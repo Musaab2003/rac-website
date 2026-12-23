@@ -7,7 +7,11 @@ document.addEventListener('DOMContentLoaded', function () {
   'use strict';
 
   // 0. Auto Active Navigation Item & Dropdown Detection
-  const currentPath = window.location.pathname.split('/').pop().toLowerCase() || 'index.html';
+  const normalizePageSlug = (p) => {
+    const clean = (p || '').split('#')[0].split('?')[0].split('/').pop().toLowerCase().replace(/\.html$/, '');
+    return clean === '' || clean === 'index' ? 'index' : clean;
+  };
+  const currentPath = normalizePageSlug(window.location.pathname);
   const navLinks = document.querySelectorAll('.temple-navbar .nav-link, .temple-navbar .dropdown-item');
 
   // Clear hardcoded active states to recompute cleanly
@@ -17,10 +21,10 @@ document.addEventListener('DOMContentLoaded', function () {
 
   navLinks.forEach(link => {
     const href = link.getAttribute('href');
-    if (!href) return;
-    const linkFile = href.split('/').pop().split('#')[0].toLowerCase();
+    if (!href || href.startsWith('#') || href.startsWith('http') || href.startsWith('mailto:') || href.startsWith('tel:')) return;
+    const linkFile = normalizePageSlug(href);
 
-    if (linkFile && (linkFile === currentPath || (currentPath === '' && linkFile === 'index.html'))) {
+    if (linkFile && linkFile === currentPath) {
       link.classList.add('active', 'current-page');
       
       // If it's a dropdown item, also light up the parent dropdown toggle

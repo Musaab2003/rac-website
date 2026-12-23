@@ -90,7 +90,7 @@ async function loadBlogs() {
         image: "assets/blog/suicide_prevention_month.jpg",
         excerpt: "September is recognised as Suicide Prevention Month, reminding us that we may know someone, but we may never truly know what they are going through.",
         content: "September is recognised as Suicide Prevention Month, reminding us that we may know someone, but we may never truly know what they are going through.\n\nSuicide does not belong to any particular gender, age, background, or type of person. We cannot say that females experience more problems than males, or males experience more problems than females. Every individual faces different circumstances, experiences pain differently, and develops their own ways of coping.\n\nSome people talk about their struggles. Others remain silent. Some pray, keep themselves busy, spend time with loved ones, or simply try to carry on with their day. Sometimes, a person who seems completely happy may be dealing with something they have never shared.\n\nWhen difficulties continue to build and a person feels unable to cope, they may reach a point where their pain feels impossible to manage. This is why suicide prevention should not begin only when someone reaches a crisis. It begins with creating an environment where people feel safe enough to speak.\n\nInstead of asking, “Why didn’t they tell anyone?”, perhaps we should ask, “Did they feel that someone would listen without judging them?”\n\nEach religion has its own teachings and understanding regarding suicide. Regardless of our beliefs, however, a person experiencing suicidal thoughts should not have to face that moment alone.\n\nWe should also avoid calling suicide or self-harm “brave” or “cowardly.” Such labels do not capture the complexity of what a person may be experiencing. What matters is recognising the pain behind the situation and helping people find support.\n\nAnd helping does not always require money, professional knowledge, or having the perfect answer.\n\nSometimes, it simply means listening.\n\nListen when someone says they are struggling. Check in when someone suddenly becomes distant. Ask how they are doing, and genuinely give them the space to answer.\n\nYou do not have to be someone’s closest friend to care. It could be a family member, colleague, classmate, neighbour, or even someone you speak to every day without knowing them personally.\n\nWe may never know what someone is carrying behind their smile.\n\nSo perhaps suicide prevention can begin with four simple actions:\n\nNotice. Ask. Listen. Stay.",
-        link: "blogPost8.html"
+        link: "/blogPost8"
       },
       {
         id: "blog-9",
@@ -103,7 +103,7 @@ async function loadBlogs() {
         image: "assets/blog/suicide_prevention_month_sinhala.jpg",
         excerpt: "සැප්තැම්බර් මාසය සියදිවි නසාගැනීම් වැළැක්වීමේ මාසය ලෙස නම් කර ඇත්තේ, අප යමෙකු හොඳින් හඳුනනවා වුවද, ඔවුන් සැබවින්ම මුහුණ දෙන්නේ කුමන ආකාරයේ අභියෝගයන්ටද යන්න අප නොදන්නා බව අපට නිරන්තරයෙන් සිහිපත් කරමිනි.",
         content: "සැප්තැම්බර් මාසය සියදිවි නසාගැනීම් වැළැක්වීමේ මාසය ලෙස නම් කර ඇත්තේ, අප යමෙකු හොඳින් හඳුනනවා වුවද, ඔවුන් සැබවින්ම මුහුණ දෙන්නේ කුමන ආකාරයේ අභියෝගයන්ටද යන්න අප නොදන්නා බව අපට නිරන්තරයෙන් සිහිපත් කරමිනි...",
-        link: "blogPost9.html"
+        link: "/blogPost9"
       },
       {
         id: "blog-10",
@@ -116,7 +116,7 @@ async function loadBlogs() {
         image: "assets/blog/suicide_prevention_month_tamil.jpg",
         excerpt: "செப்டம்பர் மாதம், 'தற்கொலை தடுப்பு மாதமாக' அனுசரிக்கப்படுகிறது. நமக்கு ஒருவரை நன்றாகத் தெரிந்திருக்கலாம்; ஆனால், அவர்கள் தங்களுக்குள் எத்தகைய வேதனைகளைக் கடந்து கொண்டிருக்கிறார்கள் என்பதை நாம் முழுமையாக அறிந்துகொள்ள முடிவதில்லை என்பதை இது நமக்கு நினைவூட்டுகிறது.",
         content: "செப்டம்பர் மாதம், 'தற்கொலை தடுப்பு மாதமாக' அனுசரிக்கப்படுகிறது. நமக்கு ஒருவரை நன்றாகத் தெரிந்திருக்கலாம்; ஆனால், அவர்கள் தங்களுக்குள் எத்தகைய வேதனைகளைக் கடந்து கொண்டிருக்கிறார்கள் என்பதை நாம் முழுமையாக அறிந்துகொள்ள முடிவதில்லை என்பதை இது நமக்கு நினைவூட்டுகிறது...",
-        link: "blogPost10.html"
+        link: "/blogPost10"
       },
       {
         id: "blog-5",
@@ -129,7 +129,7 @@ async function loadBlogs() {
         image: "assets/blog/golden_hour_cover.jpg",
         excerpt: "Golden Hour 2.0 gave us an evening where we could step away from our routines, relax, and spend time together as a club without worrying about what came next.",
         content: "With our usual busy schedules, meetings, studies, work, responsibilities, and everything happening around us...",
-        link: "blogPost5.html"
+        link: "/blogPost5"
       },
       {
         id: "blog-1",
@@ -142,7 +142,7 @@ async function loadBlogs() {
         image: "assets/gallery/IMG-20250813-WA0003.jpg",
         excerpt: "Bringing young people together through fun workshops, leadership talks, and helpful community activities.",
         content: "International Youth Day brought young leaders together to share ideas and talk about how we can help our communities.",
-        link: "blogPost1.html"
+        link: "/blogPost1"
       }
     ];
   }

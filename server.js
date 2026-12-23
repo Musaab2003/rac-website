@@ -210,17 +210,20 @@ const server = http.createServer((req, res) => {
   }
 
   fs.stat(filePath, (err, stats) => {
+    let resolvedPath = filePath;
     if (err) {
-      res.writeHead(404, { 'Content-Type': 'text/html; charset=utf-8' });
-      res.end('<h1>404 Not Found</h1><p>The requested file was not found.</p><a href="/">Return to Home</a>');
-      return;
+      if (!path.extname(filePath) && fs.existsSync(filePath + '.html')) {
+        resolvedPath = filePath + '.html';
+      } else {
+        res.writeHead(404, { 'Content-Type': 'text/html; charset=utf-8' });
+        res.end('<h1>404 Not Found</h1><p>The requested file was not found.</p><a href="/">Return to Home</a>');
+        return;
+      }
+    } else if (stats.isDirectory()) {
+      resolvedPath = path.join(filePath, 'index.html');
     }
 
-    let finalPath = filePath;
-    if (stats.isDirectory()) {
-      finalPath = path.join(filePath, 'index.html');
-    }
-
+    const finalPath = resolvedPath;
     const ext = path.extname(finalPath).toLowerCase();
     const contentType = MIME_TYPES[ext] || 'application/octet-stream';
 
