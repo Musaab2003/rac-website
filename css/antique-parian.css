@@ -414,6 +414,7 @@ section.bg-light {
 .hero-pantheon,
 .maroon-hero {
   position: relative;
+  overflow: hidden !important;
   background:
     radial-gradient(circle at 50% 38%, rgba(223, 184, 134, 0.16) 0%, transparent 62%),
     radial-gradient(circle at 14% 22%, rgba(92, 22, 43, 0.18) 0%, transparent 48%),
@@ -1364,6 +1365,12 @@ section.bg-light {
   border-bottom: 1px solid var(--parian-border) !important;
 }
 
+.award-card-img-wrap img {
+  mix-blend-mode: multiply;
+  filter: contrast(1.06) saturate(1.08);
+  border-radius: 6px;
+}
+
 .award-card-body {
   background: transparent !important;
 }
@@ -1728,24 +1735,63 @@ section.bg-light {
    ========================================================================== */
 
 @media (max-width: 991.98px) {
+  .container {
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+  }
+
+  .row.g-5,
+  .row.gx-5 {
+    --bs-gutter-x: 1.5rem !important;
+    --bs-gutter-y: 1.75rem !important;
+  }
+
   .parian-side-rail,
-  .parian-orbital-ring.ring-1 {
+  .parian-orbital-ring {
     display: none !important;
   }
 
   .hero-pantheon.parian-hero-home {
     text-align: center !important;
-    padding: 54px 16px 46px !important;
+    min-height: auto !important;
+    padding: 52px 0 44px !important;
   }
 
   .parian-hero-socials {
     justify-content: center;
   }
 
+  .temple-navbar .container {
+    gap: 10px;
+  }
+
+  .temple-navbar .navbar-toggler {
+    border: 1px solid rgba(223, 184, 134, 0.34) !important;
+    border-radius: 10px !important;
+    padding: 7px 11px !important;
+    background: rgba(255, 255, 255, 0.04) !important;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .temple-navbar .navbar-toggler:focus,
+  .temple-navbar .navbar-toggler:focus-visible {
+    box-shadow: 0 0 0 2px rgba(223, 184, 134, 0.38) !important;
+    border-color: var(--parian-gold) !important;
+    outline: none !important;
+  }
+
   .temple-navbar .navbar-collapse {
     background: rgba(16, 14, 13, 0.98) !important;
     border: 1px solid var(--parian-border) !important;
     border-radius: 16px !important;
+    padding: 12px 14px !important;
+    margin-top: 10px !important;
+    max-height: calc(100vh - 74px) !important;
+  }
+
+  .temple-navbar .nav-link {
+    padding: 9px 14px !important;
+    min-height: 40px !important;
   }
 
   .temple-navbar .nav-link.active::after,
@@ -1762,6 +1808,198 @@ section.bg-light {
   .temple-navbar .dropdown-menu {
     background: rgba(24, 21, 19, 0.96) !important;
     border: 1px solid rgba(223, 184, 134, 0.2) !important;
+  }
+
+  .parian-nike-blend-stage {
+    min-height: 365px !important;
+    padding: 38px 14px 22px !important;
+  }
+
+  .nike-exploded-stage {
+    width: min(268px, 70vw);
+  }
+
+  .map-frame-wrap,
+  .map-frame-wrap iframe {
+    min-height: 340px !important;
+  }
+
+  .footer-column-pillar {
+    border-left: none !important;
+    padding-left: 0 !important;
+    margin-top: 22px;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .hero-stats-ribbon .stat-box {
+    border-right: none !important;
+    border-bottom: none !important;
+    padding: 12px 8px !important;
+  }
+
+  .hero-stats-ribbon .stat-box:nth-child(odd) {
+    border-right: 1px solid rgba(223, 184, 134, 0.18) !important;
+  }
+
+  .hero-stats-ribbon .stat-box:nth-child(1),
+  .hero-stats-ribbon .stat-box:nth-child(2) {
+    border-bottom: 1px solid rgba(223, 184, 134, 0.18) !important;
+  }
+
+  .blog-meta-info {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 4px 10px !important;
+    align-items: center !important;
+    line-height: 1.45 !important;
+  }
+
+  .map-frame-wrap,
+  .map-frame-wrap iframe {
+    min-height: 300px !important;
+    height: 300px !important;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .brand-logo-img {
+    height: 34px !important;
+    max-width: 175px !important;
+    object-fit: contain;
+  }
+
+  .hero-pantheon.parian-hero-home {
+    padding: 38px 0 36px !important;
+  }
+
+  .parian-hero-front-img {
+    object-position: center 20%;
+    transform: scale(1);
+  }
+
+  .hero-badge-tag,
+  .avenue-tag-pill {
+    font-size: 0.61rem !important;
+    letter-spacing: 0.06em !important;
+    padding: 6px 14px !important;
+    line-height: 1.45 !important;
+    max-width: 100% !important;
+    display: inline-block !important;
+    text-align: center;
+  }
+
+  .hero-pantheon.parian-hero-home .hero-title {
+    font-size: clamp(1.75rem, 7.2vw, 2.25rem) !important;
+    line-height: 1.18 !important;
+    margin-bottom: 12px !important;
+  }
+
+  .hero-greek-motto,
+  .maroon-hero .hero-subtitle {
+    font-size: 0.86rem !important;
+    line-height: 1.65 !important;
+    margin-bottom: 20px !important;
+  }
+
+  .hero-greek-motto .greek-original {
+    font-size: 0.74rem !important;
+    letter-spacing: 0.18em !important;
+  }
+
+  .hero-cta-group {
+    width: 100%;
+    gap: 10px;
+  }
+
+  .hero-cta-group .btn-greek {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .stat-number {
+    font-size: 1.55rem !important;
+  }
+
+  .stat-label {
+    font-size: 0.68rem !important;
+    letter-spacing: 0.08em !important;
+  }
+
+  .parian-about-showcase {
+    padding: 24px 18px 20px !important;
+    border-radius: 20px !important;
+  }
+
+  .parian-nike-blend-stage {
+    min-height: 330px !important;
+    padding: 36px 10px 16px !important;
+  }
+
+  .parian-nike-blend-stage::before {
+    width: 260px;
+    height: 260px;
+  }
+
+  .nike-exploded-stage {
+    width: min(236px, 64vw);
+  }
+
+  .shield-card {
+    border-radius: 20px 20px 44px 44px !important;
+  }
+
+  .mosaic-grid {
+    grid-template-columns: 1fr !important;
+    grid-auto-rows: 245px !important;
+    gap: 14px !important;
+  }
+
+  .artifact-frame .arunalu-poster-wrap {
+    padding: 12px !important;
+  }
+
+  .arunalu-plaque {
+    padding: 20px 16px !important;
+  }
+
+  .arunalu-bank-list li {
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .award-card-img-wrap {
+    height: 185px !important;
+    padding: 18px 16px 12px !important;
+  }
+
+  .award-card img {
+    max-height: 145px !important;
+  }
+
+  .blog-img-wrap {
+    height: 195px !important;
+  }
+
+  .blog-content-body {
+    padding: 18px 16px !important;
+  }
+
+  .blog-category-badge {
+    font-size: 0.62rem !important;
+    padding: 5px 10px !important;
+    top: 10px !important;
+    left: 10px !important;
+  }
+
+  .blog-meta-info {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 4px !important;
+  }
+
+  .blog-meta-sep {
+    display: none !important;
   }
 }
 

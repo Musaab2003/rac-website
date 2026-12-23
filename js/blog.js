@@ -192,7 +192,7 @@ function renderBlogGrid() {
           <div class="blog-content-body">
             <div class="blog-meta-info">
               <span><i class="fas fa-calendar-alt text-warning me-1"></i> ${escapeHtml(dateStr)}</span>
-              <span>&bull;</span>
+              <span class="blog-meta-sep">&bull;</span>
               <span><i class="fas fa-user-pen me-1"></i> ${escapeHtml(authorStr)}</span>
             </div>
             <h4 class="blog-title">${escapeHtml(blog.title)}</h4>
