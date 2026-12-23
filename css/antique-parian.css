@@ -1,0 +1,1857 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@400;500;600;700;800&display=swap');
+
+/* ==========================================================================
+   ROTARACT CLUB OF ICBT — ANTIQUE PARIAN OBSIDIAN, GOLD & SUBTLE BURGUNDY
+   Palette: Deep Obsidian (#0D0C0B), Warm Charcoal (#161412),
+            Champagne Gold (#DFB886), Ivory (#F7F1E9), & Whisper Burgundy
+   ========================================================================== */
+
+:root {
+  /* Core Obsidian & Warm Stone Palette (Minimal, Refined Burgundy Accent) */
+  --parian-bg: #0d0c0b;
+  --parian-bg-deep: #070606;
+  --parian-bg-elevated: #161412;
+  --parian-wine: #4b1222;
+  --parian-wine-rich: #691b31;
+  --parian-surface: rgba(23, 20, 18, 0.9);
+  --parian-surface-hover: rgba(31, 26, 23, 0.96);
+  --parian-surface-soft: rgba(223, 184, 134, 0.06);
+
+  /* Champagne & Antique Gold Accents */
+  --parian-gold: #dfb886;
+  --parian-gold-bright: #f4d9b5;
+  --parian-gold-deep: #a67e4f;
+  --parian-gold-glow: rgba(223, 184, 134, 0.24);
+  --parian-gold-gradient: linear-gradient(135deg, #f1d4ac 0%, #d4a66d 55%, #b4844c 100%);
+  --parian-burgundy-gradient: linear-gradient(135deg, #5c162b 0%, #3a0d1b 65%, #230811 100%);
+
+  /* Borders & Hairlines */
+  --parian-border: rgba(223, 184, 134, 0.22);
+  --parian-border-subtle: rgba(244, 217, 181, 0.08);
+  --parian-border-strong: rgba(223, 184, 134, 0.5);
+
+  /* Typography Colors */
+  --parian-text: #ffffff;
+  --parian-text-secondary: #f0e8dd;
+  --parian-text-muted: #ccbcab;
+
+  /* Map Legacy Theme Tokens for Full Backward Compatibility */
+  --greek-crimson: #f4d9b5;
+  --greek-crimson-dark: #0d0c0b;
+  --greek-crimson-rich: #dfb886;
+  --greek-crimson-light: #f1d4ac;
+  --maroon-primary: #f4d9b5;
+  --maroon-rich: #dfb886;
+  --maroon-dark: #0d0c0b;
+  --maroon-light: #f1d4ac;
+  --greek-black: #070606;
+  --greek-black-rich: #0d0c0b;
+  --greek-beige-light: #181513;
+  --greek-beige: #141210;
+  --greek-beige-dark: #211d1a;
+  --greek-beige-stone: #2b2521;
+  --greek-parchment: #161412;
+  --parchment-bg: #0d0c0b;
+  --parchment-subtle: #0d0c0b;
+  --border-ancient: rgba(223, 184, 134, 0.22);
+  --antique-silver: #dfb886;
+  --silver-bright: #f7f1e9;
+  --silver-glow: rgba(223, 184, 134, 0.24);
+  --silver-dark: #a67e4f;
+  --silver-foil: linear-gradient(135deg, #f4d9b5 0%, #dfb886 50%, #b4844c 100%);
+  --crimson-gradient: linear-gradient(135deg, #251318 0%, #110d0d 100%);
+  --text-dark: #f7f1e9;
+  --text-main: #f7f1e9;
+  --text-muted: #9e958a;
+  --text-light: #f7f1e9;
+
+  /* Overall Cinzel Typography */
+  --font-title: 'Cinzel Decorative', 'Cinzel', Georgia, serif;
+  --font-heading: 'Cinzel', Georgia, serif;
+  --font-subheading: 'Cinzel', Georgia, serif;
+  --font-body: 'Cinzel', Georgia, serif;
+
+  /* Shadows */
+  --card-shadow: 0 22px 55px rgba(0, 0, 0, 0.6);
+  --stone-shadow: 0 18px 45px rgba(0, 0, 0, 0.58);
+  --silver-glow-shadow: 0 0 28px rgba(223, 184, 134, 0.34);
+}
+
+/* ==========================================================================
+   BASE CANVAS, CINZEL OVERALL TYPOGRAPHY & ARCHITECTURAL GRID LINES
+   ========================================================================== */
+
+html {
+  background-color: var(--parian-bg) !important;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+html,
+body {
+  font-family: 'Cinzel', Georgia, serif !important;
+  font-size: 0.94rem;
+  background-color: var(--parian-bg) !important;
+  color: var(--parian-text) !important;
+  background-image:
+    radial-gradient(circle at 14% 16%, rgba(104, 24, 46, 0.14) 0%, transparent 42%),
+    radial-gradient(circle at 86% 74%, rgba(223, 184, 134, 0.09) 0%, transparent 46%),
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.024) 0px,
+      rgba(255, 255, 255, 0.024) 1px,
+      transparent 1px,
+      transparent 240px
+    ) !important;
+  background-repeat: no-repeat, no-repeat, repeat !important;
+  background-size: 100% 100%, 100% 100%, auto !important;
+  background-attachment: scroll !important;
+  line-height: 1.82;
+}
+
+.main-scrolling-body {
+  font-family: 'Cinzel', Georgia, serif !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  color: var(--parian-text) !important;
+  line-height: 1.82;
+}
+
+body {
+  position: relative;
+}
+
+/* Apply Cinzel across all text elements while leaving FontAwesome icons intact */
+h1, h2, h3, h4, h5, h6,
+p, li, a, button, input, select, textarea, label,
+small, strong, em, blockquote, td, th,
+.greek-heading,
+.greek-title,
+.nav-link,
+.dropdown-item,
+.btn,
+.btn-greek,
+.section-tag,
+.section-title,
+.section-subtitle,
+.stat-number,
+.stat-label,
+.footer-heading,
+.footer-links-list a {
+  font-family: 'Cinzel', Georgia, serif !important;
+}
+
+h1, h2, h3, h4, h5, h6,
+.greek-heading,
+.greek-title {
+  color: var(--parian-text) !important;
+  letter-spacing: 0.035em;
+  font-weight: 700;
+}
+
+p, li, td, th, label {
+  color: var(--parian-text-secondary);
+  letter-spacing: 0.015em;
+  font-weight: 500;
+}
+
+.text-muted,
+small.text-muted,
+p.text-muted {
+  color: var(--parian-text-muted) !important;
+}
+
+.text-dark {
+  color: var(--parian-text) !important;
+}
+
+.bg-white,
+.bg-light,
+section.bg-white,
+section.bg-light {
+  background: transparent !important;
+  background-color: transparent !important;
+}
+
+.border,
+.border-top,
+.border-bottom {
+  border-color: var(--parian-border) !important;
+}
+
+/* ==========================================================================
+   MINIMALIST OBSIDIAN NAVIGATION BAR
+   ========================================================================== */
+
+.temple-navbar {
+  background: rgba(13, 12, 11, 0.94) !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+  border-bottom: 1px solid rgba(223, 184, 134, 0.18) !important;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.5) !important;
+  padding: 10px 0 !important;
+}
+
+.temple-navbar::before {
+  display: none !important;
+  content: none !important;
+}
+
+.brand-logo-img {
+  height: 42px;
+  filter: drop-shadow(0 2px 12px rgba(223, 184, 134, 0.24)) !important;
+}
+
+.brand-logo-img:hover {
+  filter: drop-shadow(0 0 18px rgba(244, 217, 181, 0.55)) scale(1.02) !important;
+}
+
+.temple-navbar .nav-link {
+  font-size: 0.82rem !important;
+  font-weight: 600 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.08em !important;
+  color: #ccc4b8 !important;
+  padding: 8px 13px !important;
+  margin: 0 2px !important;
+  border-radius: 999px !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  position: relative;
+  transition: color 0.25s ease !important;
+}
+
+.temple-navbar .nav-link:hover {
+  color: #ffffff !important;
+  background: transparent !important;
+  text-shadow: 0 0 12px rgba(244, 217, 181, 0.35) !important;
+}
+
+.temple-navbar .nav-link.active,
+.temple-navbar .nav-link.current-page {
+  background: transparent !important;
+  color: #ffffff !important;
+  font-weight: 700 !important;
+  box-shadow: none !important;
+  border: none !important;
+}
+
+.temple-navbar .nav-link.active::after,
+.temple-navbar .nav-link.current-page::after {
+  content: "";
+  position: absolute;
+  bottom: 2px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 24px;
+  height: 2px;
+  background: var(--parian-gold);
+  border-radius: 2px;
+  box-shadow: 0 0 12px rgba(223, 184, 134, 0.78);
+}
+
+.temple-navbar .dropdown-menu {
+  background: rgba(19, 17, 15, 0.96) !important;
+  backdrop-filter: blur(18px);
+  border: 1px solid var(--parian-border) !important;
+  border-radius: 14px !important;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8) !important;
+  padding: 8px !important;
+}
+
+.temple-navbar .dropdown-item {
+  color: #d4cbc0 !important;
+  font-size: 0.8rem !important;
+  letter-spacing: 0.06em !important;
+  padding: 9px 16px !important;
+  border-radius: 8px !important;
+}
+
+.temple-navbar .dropdown-item:hover,
+.temple-navbar .dropdown-item.active {
+  background: rgba(223, 184, 134, 0.14) !important;
+  color: var(--parian-gold-bright) !important;
+  font-weight: 700 !important;
+  padding-left: 20px !important;
+}
+
+.temple-navbar .btn-nav-silver {
+  background: rgba(223, 184, 134, 0.08) !important;
+  color: var(--parian-gold-bright) !important;
+  border: 1px solid rgba(223, 184, 134, 0.5) !important;
+  box-shadow: inset 0 0 18px rgba(223, 184, 134, 0.06) !important;
+  font-size: 0.78rem !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase !important;
+  padding: 8px 18px !important;
+  border-radius: 999px !important;
+}
+
+.temple-navbar .btn-nav-silver:hover {
+  background: var(--parian-gold-gradient) !important;
+  color: #151210 !important;
+  border-color: var(--parian-gold-bright) !important;
+  box-shadow: 0 6px 24px rgba(223, 184, 134, 0.34) !important;
+  filter: none !important;
+}
+
+/* ==========================================================================
+   PILL CTA BUTTONS (CHAMPAGNE GOLD, OBSIDIAN & SUBTLE BURGUNDY)
+   ========================================================================== */
+
+.btn-greek {
+  text-transform: uppercase !important;
+  letter-spacing: 0.08em !important;
+  font-size: 0.82rem !important;
+  font-weight: 700 !important;
+  padding: 12px 26px !important;
+  border-radius: 999px !important;
+  transition: all 0.3s cubic-bezier(0.2, 0.8, 0.2, 1) !important;
+}
+
+.btn-greek::after,
+.btn-nav-silver::after {
+  display: none !important;
+}
+
+/* Primary Warm Champagne Gold Pill */
+.btn-silver,
+.btn-parian-gold {
+  background: var(--parian-gold-gradient) !important;
+  color: #171310 !important;
+  border: 1px solid rgba(244, 217, 181, 0.85) !important;
+  box-shadow: 0 8px 26px rgba(223, 184, 134, 0.25) !important;
+}
+
+.btn-silver:hover,
+.btn-parian-gold:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 12px 34px rgba(223, 184, 134, 0.42) !important;
+  filter: brightness(1.06) !important;
+  color: #0d0c0b !important;
+}
+
+/* Secondary Outlined Obsidian Pill */
+.btn-stone,
+.btn-parian-outline {
+  background: rgba(255, 255, 255, 0.04) !important;
+  color: var(--parian-text) !important;
+  border: 1px solid rgba(223, 184, 134, 0.44) !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+
+.btn-stone:hover,
+.btn-parian-outline:hover {
+  background: rgba(223, 184, 134, 0.14) !important;
+  border-color: var(--parian-gold-bright) !important;
+  color: var(--parian-gold-bright) !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 8px 24px rgba(223, 184, 134, 0.16) !important;
+}
+
+.btn-stone .text-dark,
+.btn-stone i.text-dark {
+  color: var(--parian-gold) !important;
+}
+
+/* Tertiary Subtle Touch-of-Burgundy Pill */
+.btn-crimson {
+  background: var(--parian-burgundy-gradient) !important;
+  color: var(--parian-gold-bright) !important;
+  border: 1px solid rgba(223, 184, 134, 0.42) !important;
+  box-shadow: 0 8px 22px rgba(75, 18, 34, 0.28) !important;
+}
+
+.btn-crimson:hover {
+  background: var(--parian-gold-gradient) !important;
+  color: #171310 !important;
+  border-color: var(--parian-gold-bright) !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 10px 30px rgba(223, 184, 134, 0.34) !important;
+}
+
+/* ==========================================================================
+   DIVIDERS & ARCHITECTURAL ACCENTS
+   ========================================================================== */
+
+.greek-frieze-border,
+.greek-frieze-border-crimson {
+  background: none !important;
+  background-image: none !important;
+  animation: none !important;
+  height: 1px !important;
+  width: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(223, 184, 134, 0.2) 20%,
+    rgba(223, 184, 134, 0.52) 50%,
+    rgba(223, 184, 134, 0.2) 80%,
+    transparent 100%
+  ) !important;
+  position: relative;
+}
+
+.greek-divider::before,
+.greek-divider::after {
+  height: 1px !important;
+  background: linear-gradient(to right, transparent, rgba(223, 184, 134, 0.52), transparent) !important;
+}
+
+.greek-divider-icon {
+  color: var(--parian-gold) !important;
+  font-size: 1.05rem !important;
+}
+
+/* ==========================================================================
+   HERO SECTION — BLENDED CLASSICAL HARP & STATUES FRONT IMAGE UNDER NAVBAR
+   ========================================================================== */
+
+.hero-pantheon,
+.maroon-hero {
+  position: relative;
+  background:
+    radial-gradient(circle at 50% 38%, rgba(223, 184, 134, 0.16) 0%, transparent 62%),
+    radial-gradient(circle at 14% 22%, rgba(92, 22, 43, 0.18) 0%, transparent 48%),
+    linear-gradient(180deg, rgba(13, 12, 11, 0.72) 0%, rgba(13, 12, 11, 0.8) 65%, #0d0c0b 100%),
+    url("../assets/hero-bg.jpg") center center / cover no-repeat !important;
+  color: var(--parian-text) !important;
+  overflow: hidden;
+  border-bottom: 1px solid rgba(223, 184, 134, 0.14);
+}
+
+.hero-pantheon::before,
+.maroon-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.025) 0px,
+      rgba(255, 255, 255, 0.025) 1px,
+      transparent 1px,
+      transparent 240px
+    );
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* Homepage Hero with Blended Statues & Golden Harp Portal Directly Under Navbar */
+.hero-pantheon.parian-hero-home {
+  min-height: 92vh;
+  padding: 96px 0 64px !important;
+  text-align: center !important;
+  background: #0d0c0b !important;
+  background-image: none !important;
+}
+
+.parian-hero-front-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  perspective: 1400px;
+}
+
+.parian-hero-front-scene {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.parian-hero-front-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 28%;
+  display: block;
+  filter: brightness(0.86) contrast(1.06) saturate(0.95);
+  transform: scale(1.04);
+}
+
+/* Symmetrical center-balanced blend into dark obsidian canvas */
+.parian-hero-front-backdrop::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(13, 12, 11, 0.78) 0%, rgba(13, 12, 11, 0.34) 28%, rgba(13, 12, 11, 0.42) 64%, #0d0c0b 100%),
+    radial-gradient(ellipse at 50% 42%, rgba(13, 12, 11, 0.48) 0%, rgba(13, 12, 11, 0.24) 55%, rgba(13, 12, 11, 0.72) 100%),
+    radial-gradient(circle at 50% 18%, rgba(92, 22, 43, 0.14) 0%, transparent 50%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.parian-orbital-rings {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 2;
+}
+
+.parian-orbital-ring {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid rgba(223, 184, 134, 0.16);
+}
+
+.parian-orbital-ring.ring-1 {
+  width: 560px;
+  height: 560px;
+  top: -190px;
+  left: -170px;
+}
+
+.parian-orbital-ring.ring-2 {
+  width: 440px;
+  height: 440px;
+  top: 46%;
+  right: 8%;
+  transform: translateY(-50%);
+  border-color: rgba(223, 184, 134, 0.2);
+}
+
+.parian-orbital-ring.ring-3 {
+  width: 620px;
+  height: 620px;
+  top: 46%;
+  right: 2%;
+  transform: translateY(-50%);
+  border-style: dashed;
+  border-color: rgba(244, 217, 181, 0.08);
+}
+
+/* Left Vertical Progress Rail */
+.parian-side-rail {
+  position: absolute;
+  left: 26px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  z-index: 5;
+}
+
+.parian-rail-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: rgba(244, 217, 181, 0.28);
+  transition: all 0.3s ease;
+  display: block;
+}
+
+.parian-rail-dot.active,
+.parian-rail-dot:hover {
+  background: var(--parian-gold);
+  box-shadow: 0 0 0 4px rgba(223, 184, 134, 0.24);
+  transform: scale(1.25);
+}
+
+/* Bottom-Left Minimal Hero Socials */
+.parian-hero-socials {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 26px;
+}
+
+.parian-hero-social-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid rgba(223, 184, 134, 0.32);
+  background: rgba(13, 12, 11, 0.55);
+  backdrop-filter: blur(8px);
+  color: var(--parian-gold-bright);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.82rem;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.parian-hero-social-btn:hover {
+  border-color: var(--parian-gold-bright);
+  background: var(--parian-gold-gradient);
+  color: #171310;
+  transform: translateY(-2px);
+}
+
+/* Interactive 3D Hero Showcase Card / Portal (Right Column Optional Floating Frame) */
+.parian-hero-showcase-frame {
+  position: relative;
+  border-radius: 24px;
+  overflow: hidden;
+  border: 1px solid rgba(223, 184, 134, 0.38);
+  background: rgba(13, 12, 11, 0.45);
+  backdrop-filter: blur(6px);
+  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.72), 0 0 40px rgba(223, 184, 134, 0.16);
+}
+
+/* Hero Badge, Title, Motto */
+.hero-badge-tag,
+.avenue-tag-pill {
+  background: rgba(13, 12, 11, 0.65) !important;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(223, 184, 134, 0.4) !important;
+  color: var(--parian-gold-bright) !important;
+  font-size: 0.74rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.14em !important;
+  box-shadow: none !important;
+  border-radius: 999px !important;
+}
+
+.hero-badge-tag i,
+.avenue-tag-pill i {
+  color: var(--parian-gold) !important;
+}
+
+.hero-title,
+.maroon-hero h1,
+.maroon-hero h1.hero-main-title {
+  color: #ffffff !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.04em !important;
+  font-weight: 800 !important;
+  text-shadow: 0 8px 32px rgba(0, 0, 0, 0.85) !important;
+}
+
+.hero-pantheon.parian-hero-home .hero-title {
+  font-size: clamp(2.15rem, 4.2vw, 3.65rem) !important;
+  line-height: 1.15 !important;
+}
+
+.hero-title .silver-accent,
+.silver-gradient-text {
+  background: linear-gradient(135deg, #faebd3 0%, #dfb886 55%, #b98952 100%) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  text-shadow: none !important;
+}
+
+.hero-greek-motto,
+.maroon-hero .hero-subtitle {
+  font-style: normal !important;
+  font-size: 0.96rem !important;
+  color: #ece4da !important;
+  line-height: 1.8 !important;
+  letter-spacing: 0.02em !important;
+  text-shadow: 0 4px 18px rgba(0, 0, 0, 0.9) !important;
+}
+
+.hero-greek-motto .greek-original {
+  font-size: 0.82rem !important;
+  letter-spacing: 0.26em !important;
+  text-transform: uppercase;
+  color: var(--parian-gold-bright) !important;
+  margin-top: 10px;
+}
+
+/* Stats Ribbon */
+.hero-stats-ribbon {
+  background: rgba(18, 16, 14, 0.9) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  border: 1px solid var(--parian-border) !important;
+  border-radius: 18px !important;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65) !important;
+  padding: 22px 18px !important;
+}
+
+.stat-icon,
+.stat-icon.fa-fire-flame-curved,
+.stat-icon.fa-hourglass-half,
+.stat-icon.fa-trophy,
+.stat-icon.fa-users-gear {
+  animation: none !important;
+}
+
+.stat-box {
+  border-right: 1px solid rgba(223, 184, 134, 0.16) !important;
+}
+
+.stat-icon {
+  color: var(--parian-gold) !important;
+  font-size: 1.35rem !important;
+}
+
+.stat-icon.fa-fire-flame-curved {
+  color: var(--parian-gold-bright) !important;
+}
+
+.stat-number {
+  color: #ffffff !important;
+  font-size: 1.95rem !important;
+}
+
+.stat-label {
+  color: var(--parian-text-muted) !important;
+  font-size: 0.72rem !important;
+  letter-spacing: 0.12em !important;
+}
+
+/* ==========================================================================
+   SECTION HEADINGS & ABOUT ARCHIVAL SHOWCASE
+   ========================================================================== */
+
+.section-tag {
+  color: var(--parian-gold) !important;
+  font-size: 0.78rem !important;
+  letter-spacing: 0.2em !important;
+  font-weight: 700 !important;
+}
+
+.section-title {
+  color: var(--parian-text) !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.04em !important;
+  text-shadow: 0 4px 18px rgba(0, 0, 0, 0.5) !important;
+  font-size: clamp(1.75rem, 3.2vw, 2.5rem) !important;
+}
+
+.section-subtitle {
+  color: var(--parian-text-muted) !important;
+  font-size: 0.96rem !important;
+}
+
+/* About Us Showcase Card — Obsidian + Gold + Whisper of Burgundy */
+.parian-about-showcase {
+  background:
+    radial-gradient(circle at 80% 50%, rgba(223, 184, 134, 0.13) 0%, transparent 48%),
+    radial-gradient(circle at 18% 25%, rgba(92, 22, 43, 0.14) 0%, transparent 55%),
+    linear-gradient(145deg, rgba(24, 21, 19, 0.92) 0%, rgba(14, 13, 12, 0.96) 100%) !important;
+  border: 1px solid var(--parian-border);
+  border-radius: 26px;
+  padding: clamp(28px, 4vw, 48px);
+  box-shadow: var(--card-shadow);
+  margin-bottom: 40px;
+  overflow: visible;
+}
+
+/* Scroll-Driven 3D Exploded View Nike Sculpture */
+.parian-nike-blend-stage {
+  --nike-exp: 0;
+  --nike-tilt-x: 0deg;
+  --nike-tilt-y: 0deg;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 440px;
+  perspective: 1250px;
+  background: transparent;
+  overflow: visible;
+}
+
+.parian-nike-blend-stage::before {
+  content: "";
+  position: absolute;
+  width: 390px;
+  height: 390px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(223, 184, 134, 0.20) 0%,
+    rgba(104, 24, 46, 0.09) 46%,
+    transparent 74%
+  );
+  pointer-events: none;
+  z-index: 0;
+  transform: scale(calc(1 + var(--nike-exp) * 0.14));
+}
+
+.nike-exploded-stage {
+  position: relative;
+  z-index: 1;
+  width: min(312px, 78vw);
+  aspect-ratio: 2 / 3;
+  transform-style: preserve-3d;
+  will-change: transform;
+  transform:
+    rotateY(calc(var(--nike-exp) * -16deg + var(--nike-tilt-y)))
+    rotateX(calc(var(--nike-exp) * 5deg + var(--nike-tilt-x)))
+    scale(calc(1 - var(--nike-exp) * 0.02));
+}
+
+.nike-layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+  transform-style: preserve-3d;
+  backface-visibility: visible;
+  will-change: transform;
+}
+
+/* Layer 0: Deep Architectural Blueprint Halo Rings */
+.nike-layer-blueprint {
+  transform:
+    translate3d(calc(var(--nike-exp) * -28px), calc(var(--nike-exp) * 14px), calc(var(--nike-exp) * -110px))
+    rotateY(calc(var(--nike-exp) * 5deg))
+    scale(calc(1 + var(--nike-exp) * 0.06));
+  opacity: calc(0.10 + var(--nike-exp) * 0.85);
+}
+
+.nike-orbit-ring {
+  position: absolute;
+  top: 34.4%;
+  left: 50.7%;
+  border-radius: 50%;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+}
+
+.nike-orbit-outer {
+  width: 82%;
+  aspect-ratio: 1;
+  border: 1px dashed rgba(223, 184, 134, 0.44);
+}
+
+.nike-orbit-inner {
+  width: 68%;
+  aspect-ratio: 1;
+  border: 1px solid rgba(223, 184, 134, 0.24);
+}
+
+.nike-depth-axis {
+  position: absolute;
+  top: 12%;
+  bottom: 14%;
+  left: 50.7%;
+  width: 1px;
+  background: linear-gradient(180deg, transparent 0%, rgba(223, 184, 134, 0.30) 50%, transparent 100%);
+  transform: translateX(-50%);
+}
+
+/* Layer 1: Golden Celestial Sun Disc */
+.nike-layer-disc {
+  transform:
+    translate3d(calc(var(--nike-exp) * 52px), calc(var(--nike-exp) * -14px), calc(var(--nike-exp) * -60px))
+    rotateY(calc(var(--nike-exp) * 14deg))
+    scale(calc(1 - var(--nike-exp) * 0.05));
+  filter: drop-shadow(0 18px 28px rgba(0, 0, 0, 0.58));
+}
+
+/* Layer 2: Winged Victory Parian Marble Sculpture */
+.nike-layer-statue {
+  transform: translate3d(calc(var(--nike-exp) * -4px), calc(var(--nike-exp) * 4px), calc(var(--nike-exp) * 40px));
+  filter: drop-shadow(0 20px 30px rgba(0, 0, 0, 0.72));
+  -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 84%, transparent 100%);
+  mask-image: linear-gradient(180deg, #000 0%, #000 84%, transparent 100%);
+}
+
+/* Layer 3: Foreground Golden Laurel Wreath */
+.nike-layer-wreath {
+  transform:
+    translate3d(calc(var(--nike-exp) * -20px), calc(var(--nike-exp) * -30px), calc(var(--nike-exp) * 95px))
+    rotateZ(calc(var(--nike-exp) * -7deg))
+    scale(calc(1 + var(--nike-exp) * 0.08));
+  filter:
+    drop-shadow(0 14px 20px rgba(0, 0, 0, 0.62))
+    drop-shadow(0 0 18px rgba(223, 184, 134, 0.25));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .parian-nike-blend-stage {
+    --nike-exp: 0 !important;
+    --nike-tilt-x: 0deg !important;
+    --nike-tilt-y: 0deg !important;
+  }
+}
+
+@keyframes parianDiceRotate {
+  0% {
+    transform: rotateX(0deg) rotateY(0deg) rotateZ(0deg);
+  }
+  25% {
+    transform: rotateX(18deg) rotateY(90deg) rotateZ(7deg);
+  }
+  50% {
+    transform: rotateX(-16deg) rotateY(180deg) rotateZ(-6deg);
+  }
+  75% {
+    transform: rotateX(15deg) rotateY(270deg) rotateZ(5deg);
+  }
+  100% {
+    transform: rotateX(0deg) rotateY(360deg) rotateZ(0deg);
+  }
+}
+
+/* ==========================================================================
+   INTERACTIVE 3D POINTER-ROTATABLE IMAGE ELEMENTS (SITE-WIDE)
+   ========================================================================== */
+
+.parian-3d-stage {
+  perspective: 1100px;
+}
+
+.parian-3d-element {
+  position: relative;
+  transform-style: preserve-3d;
+  cursor: grab;
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.parian-3d-element.is-pointer-active,
+.parian-3d-element.is-dragging {
+  transition: none !important;
+}
+
+.parian-3d-element.is-dragging {
+  cursor: grabbing !important;
+}
+
+.mosaic-item.parian-3d-element:hover,
+.mosaic-item.parian-3d-element:hover img {
+  transform: none;
+}
+
+.parian-3d-element::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle 260px at var(--glare-x, 50%) var(--glare-y, 50%),
+    rgba(244, 217, 181, 0.22) 0%,
+    rgba(244, 217, 181, 0.05) 40%,
+    transparent 75%
+  );
+  opacity: 0;
+  transition: opacity 0.25s ease;
+  pointer-events: none;
+  z-index: 4;
+  border-radius: inherit;
+}
+
+.parian-3d-element.is-pointer-active::after {
+  opacity: 1;
+}
+
+/* Standalone cutout doesn't need rectangular glare overlay */
+.parian-nike-dice-rotor.parian-3d-element::after {
+  display: none !important;
+}
+
+.parian-3d-element img {
+  pointer-events: none;
+  -webkit-user-drag: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .parian-nike-dice-rotor {
+    animation: none;
+  }
+}
+
+/* ==========================================================================
+   UNIVERSAL OBSIDIAN, GOLD & SUBTLE BURGUNDY CARDS (ALL PAGES)
+   ========================================================================== */
+
+.stone-tablet,
+.parchment-scroll,
+.chronicle-card,
+.shield-card,
+.artifact-frame,
+.artifact-plaque,
+.manuscript-card,
+.testimonial-stele,
+.leader-coin-card,
+.mentor-coin-card,
+.fame-coin-card,
+.founder-spotlight-card,
+.award-card,
+.avenue-overview-stela,
+.avenue-card,
+.avenue-project-card,
+.contact-stele-card,
+.blog-card-stele,
+.blog-card,
+.ceremonial-card,
+.principle-pillar-card,
+.invocation-scroll-box,
+.article-content-card,
+.maroon-quote-card,
+.greek-side-box,
+.council-agora-card,
+.impact-pillar-card,
+.action-step-card,
+.helpline-box,
+.helpline-card,
+.stat-metric-box,
+.story-inline-photo-box,
+.lightbox-content-box,
+.modal-content {
+  background:
+    radial-gradient(circle at top right, rgba(223, 184, 134, 0.08) 0%, rgba(92, 22, 43, 0.09) 34%, transparent 62%),
+    linear-gradient(155deg, rgba(25, 22, 20, 0.96) 0%, rgba(14, 13, 12, 0.98) 100%) !important;
+  border: 1px solid var(--parian-border) !important;
+  outline: none !important;
+  color: var(--parian-text) !important;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.56) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+.stone-tablet,
+.chronicle-card,
+.leader-coin-card,
+.mentor-coin-card,
+.fame-coin-card,
+.founder-spotlight-card,
+.award-card,
+.avenue-card,
+.avenue-project-card,
+.contact-stele-card,
+.blog-card-stele,
+.manuscript-card,
+.ceremonial-card,
+.principle-pillar-card,
+.testimonial-stele,
+.council-agora-card {
+  border-radius: 20px !important;
+}
+
+.stone-tablet::before,
+.parchment-scroll::after {
+  display: none !important;
+}
+
+.stone-tablet:hover,
+.chronicle-card:hover,
+.shield-card:hover,
+.artifact-frame:hover,
+.manuscript-card:hover,
+.leader-coin-card:hover,
+.mentor-coin-card:hover,
+.fame-coin-card:hover,
+.award-card:hover,
+.avenue-card:hover,
+.avenue-project-card:hover,
+.contact-stele-card:hover,
+.blog-card-stele:hover,
+.blog-card:hover,
+.ceremonial-card:hover,
+.principle-pillar-card:hover,
+.council-agora-card:hover {
+  background:
+    radial-gradient(circle at top right, rgba(223, 184, 134, 0.14) 0%, rgba(92, 22, 43, 0.12) 38%, transparent 66%),
+    linear-gradient(155deg, rgba(33, 29, 26, 0.96) 0%, rgba(19, 17, 15, 0.98) 100%) !important;
+  border-color: var(--parian-border-strong) !important;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.72), 0 0 24px rgba(223, 184, 134, 0.16) !important;
+  transform: translateY(-6px) !important;
+}
+
+/* Card Typography & Inner Dividers */
+.stone-tablet h4,
+.chronicle-card h4,
+.chronicle-card h5,
+.shield-title,
+.artifact-title,
+.manuscript-title,
+.leader-title,
+.mentor-title,
+.fame-title,
+.author-name,
+.contact-stele-title,
+.blog-title,
+.avenue-card-title,
+.principle-title,
+.award-card-body h5,
+.story-heading,
+.article-lead-text,
+.maroon-quote-text {
+  color: var(--parian-text) !important;
+}
+
+.shield-god-archetype,
+.chronicle-year,
+.artifact-category,
+.manuscript-date,
+.leader-role,
+.mentor-role,
+.fame-tenure,
+.contact-stele-tag,
+.principle-number {
+  color: var(--parian-gold) !important;
+  letter-spacing: 0.12em !important;
+}
+
+.shield-desc,
+.artifact-desc,
+.manuscript-snippet,
+.leader-desc,
+.mentor-desc,
+.fame-citation,
+.contact-stele-desc,
+.blog-excerpt,
+.blog-meta-info,
+.avenue-card-text,
+.principle-desc,
+.award-card-body p,
+.story-paragraph,
+.article-paragraph,
+.testimonial-quote,
+.author-role {
+  color: var(--parian-text-secondary) !important;
+}
+
+.testimonial-quote {
+  font-size: 1rem !important;
+  line-height: 1.75 !important;
+}
+
+.testimonial-stele::before {
+  color: rgba(223, 184, 134, 0.24) !important;
+}
+
+.stone-tablet-header,
+.testimonial-author,
+.artifact-meta,
+.story-heading {
+  border-color: rgba(223, 184, 134, 0.18) !important;
+}
+
+.artifact-meta {
+  color: var(--parian-text-muted) !important;
+}
+
+.artifact-plaque {
+  border-radius: 0 !important;
+  border: none !important;
+  border-top: 1px solid var(--parian-border) !important;
+}
+
+/* Arunalu Sinaha Featured Split Card */
+.artifact-frame .arunalu-poster-wrap {
+  position: relative !important;
+  background: #141210 !important;
+  height: 100% !important;
+  min-height: 0 !important;
+  padding: 18px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  overflow: hidden !important;
+}
+
+.artifact-frame .arunalu-poster-wrap img.arunalu-poster-img {
+  width: 100% !important;
+  height: auto !important;
+  max-width: 100% !important;
+  max-height: 540px !important;
+  object-fit: contain !important;
+  object-position: center center !important;
+  display: block !important;
+  border-radius: 14px !important;
+}
+
+.arunalu-bag-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: rgba(223, 184, 134, 0.14);
+  border: 1px solid rgba(223, 184, 134, 0.36);
+  color: var(--parian-gold-bright);
+  font-family: 'Cinzel', serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.arunalu-plaque {
+  padding: clamp(22px, 3vw, 34px) !important;
+}
+
+@media (min-width: 768px) {
+  .arunalu-plaque {
+    border-top: none !important;
+    border-left: 1px solid var(--parian-border) !important;
+  }
+}
+
+.arunalu-bank-box {
+  background: rgba(13, 12, 11, 0.78);
+  border: 1px solid rgba(223, 184, 134, 0.34);
+  border-radius: 14px;
+  padding: 14px 16px;
+}
+
+.arunalu-bank-heading {
+  font-family: 'Cinzel', serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--parian-gold-bright);
+  margin-bottom: 8px;
+}
+
+.arunalu-bank-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 5px;
+  font-size: 0.88rem;
+  color: var(--parian-text-muted);
+}
+
+.arunalu-bank-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.arunalu-bank-list strong {
+  color: var(--parian-text);
+  letter-spacing: 0.03em;
+}
+
+/* Shield Cards */
+.shield-card {
+  border-radius: 24px 24px 80px 80px !important;
+}
+
+.shield-card::before {
+  display: none !important;
+}
+
+/* Circular Medallions & Icons */
+.stone-tablet-icon,
+.chronicle-column-marker,
+.shield-medallion,
+.oracle-info-icon,
+.contact-stele-icon,
+.avenue-overview-icon,
+.benefit-pottery-icon,
+.principle-icon-circle,
+.agora-icon-badge,
+.coin-social-btn,
+.leader-social-link {
+  background: rgba(18, 16, 14, 0.95) !important;
+  border: 1px solid rgba(223, 184, 134, 0.45) !important;
+  color: var(--parian-gold) !important;
+  box-shadow: 0 0 18px rgba(223, 184, 134, 0.14) !important;
+}
+
+.stone-tablet-icon i,
+.contact-stele-icon i,
+.agora-icon-badge i {
+  color: var(--parian-gold) !important;
+}
+
+.stone-tablet:hover .stone-tablet-icon,
+.chronicle-node:hover .chronicle-column-marker,
+.shield-card:hover .shield-medallion,
+.contact-stele-card:hover .contact-stele-icon,
+.avenue-overview-stela:hover .avenue-overview-icon,
+.principle-pillar-card:hover .principle-icon-circle,
+.coin-social-btn:hover,
+.leader-social-link:hover {
+  background: var(--parian-gold-gradient) !important;
+  color: #171310 !important;
+  border-color: var(--parian-gold-bright) !important;
+  box-shadow: 0 0 26px rgba(223, 184, 134, 0.44) !important;
+}
+
+.stone-tablet:hover .stone-tablet-icon i,
+.contact-stele-card:hover .contact-stele-icon i,
+.coin-social-btn:hover i,
+.leader-social-link:hover i {
+  color: #171310 !important;
+}
+
+/* Portrait Bezels (RacFam, Guiding Lights, Hall of Fame) */
+.leader-portrait-wrap,
+.mentor-portrait-wrap,
+.fame-portrait-wrap {
+  background: radial-gradient(circle at 50% 32%, rgba(223, 184, 134, 0.24) 0%, #181513 74%) !important;
+  border: 2px solid rgba(223, 184, 134, 0.58) !important;
+  box-shadow:
+    inset 0 0 24px rgba(0, 0, 0, 0.55),
+    0 0 26px rgba(223, 184, 134, 0.18) !important;
+  overflow: hidden !important;
+}
+
+.leader-portrait-wrap .leader-img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: var(--portrait-pos, 50% 20%) !important;
+  transform: scale(var(--portrait-scale, 1)) !important;
+  transform-origin: center 22% !important;
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+.leader-coin-card:hover .leader-portrait-wrap .leader-img {
+  transform: scale(calc(var(--portrait-scale, 1) * 1.06)) !important;
+}
+
+.leader-placeholder-icon {
+  font-size: 3rem !important;
+  color: var(--parian-gold) !important;
+  opacity: 0.85;
+}
+
+.mentor-badge,
+.fame-crown-badge {
+  background: rgba(223, 184, 134, 0.1) !important;
+  color: var(--parian-gold-bright) !important;
+  border: 1px solid rgba(223, 184, 134, 0.36) !important;
+}
+
+/* Timeline Spine */
+.greek-chronicle::before {
+  width: 2px !important;
+  background: linear-gradient(180deg, transparent, var(--parian-gold) 15%, var(--parian-gold) 85%, transparent) !important;
+  box-shadow: 0 0 14px rgba(223, 184, 134, 0.35) !important;
+}
+
+/* Badges & Filter Pills */
+.filter-btn,
+.blog-filter-btn,
+.image-preset-pill,
+.lang-switcher-pill {
+  background: rgba(255, 255, 255, 0.04) !important;
+  border: 1px solid var(--parian-border) !important;
+  color: var(--parian-text-secondary) !important;
+  border-radius: 999px !important;
+}
+
+.filter-btn:hover,
+.filter-btn.active,
+.blog-filter-btn:hover,
+.blog-filter-btn.active,
+.image-preset-pill:hover,
+.lang-switcher-pill.active {
+  background: var(--parian-gold-gradient) !important;
+  color: #171310 !important;
+  border-color: var(--parian-gold-bright) !important;
+  box-shadow: 0 6px 22px rgba(223, 184, 134, 0.3) !important;
+}
+
+.artifact-status-badge,
+.blog-category-badge,
+.avenue-project-badge {
+  background: rgba(13, 12, 11, 0.88) !important;
+  border: 1px solid rgba(223, 184, 134, 0.45) !important;
+  color: var(--parian-gold-bright) !important;
+  border-radius: 999px !important;
+}
+
+/* Award Card Image Stage */
+.award-card-img-wrap {
+  background: radial-gradient(circle at center, rgba(247, 241, 233, 0.96) 0%, #e4dcd0 100%) !important;
+  border-bottom: 1px solid var(--parian-border) !important;
+}
+
+.award-card-body {
+  background: transparent !important;
+}
+
+/* Mosaic Gallery */
+.mosaic-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  grid-auto-rows: 275px !important;
+  gap: 22px !important;
+}
+
+.mosaic-item {
+  border: 1px solid var(--parian-border) !important;
+  border-radius: 20px !important;
+  background: #141210 !important;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.56) !important;
+}
+
+.mosaic-item:hover {
+  border-color: var(--parian-border-strong) !important;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.72), 0 0 24px rgba(223, 184, 134, 0.16) !important;
+}
+
+.mosaic-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.mosaic-overlay {
+  background: linear-gradient(180deg, transparent 40%, rgba(13, 12, 11, 0.94) 100%) !important;
+}
+
+@media (max-width: 991.98px) {
+  .mosaic-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    grid-auto-rows: 290px !important;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .mosaic-grid {
+    grid-template-columns: 1fr !important;
+    grid-auto-rows: 280px !important;
+  }
+}
+
+.mosaic-title {
+  color: var(--parian-gold-bright) !important;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.85) !important;
+  letter-spacing: 0.14em !important;
+  font-weight: 700 !important;
+}
+
+.mosaic-tag {
+  color: var(--parian-gold) !important;
+}
+
+/* ==========================================================================
+   FORMS, INPUTS, & INLINE OVERRIDE CLEANUP
+   ========================================================================== */
+
+.form-stele-wrapper,
+.membership-temple-wrap,
+.p-4.p-md-5.rounded-3.border[style*="linear-gradient"],
+.p-4.p-md-5.rounded-4.text-center.border[style*="linear-gradient"] {
+  background:
+    radial-gradient(circle at top right, rgba(223, 184, 134, 0.1) 0%, rgba(92, 22, 43, 0.12) 45%, transparent 65%),
+    linear-gradient(145deg, #191614 0%, #0e0d0c 100%) !important;
+  border: 1px solid var(--parian-border-strong) !important;
+  border-radius: 22px !important;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.72) !important;
+}
+
+.greek-form-control,
+.form-stele-wrapper .form-control,
+.form-stele-wrapper .form-select,
+.form-control,
+.form-select {
+  background: rgba(255, 255, 255, 0.045) !important;
+  border: 1px solid rgba(223, 184, 134, 0.28) !important;
+  border-radius: 12px !important;
+  color: var(--parian-text) !important;
+}
+
+.greek-form-control:focus,
+.form-stele-wrapper .form-control:focus,
+.form-stele-wrapper .form-select:focus,
+.form-control:focus,
+.form-select:focus {
+  background: rgba(255, 255, 255, 0.07) !important;
+  border-color: var(--parian-gold-bright) !important;
+  box-shadow: 0 0 0 3px rgba(223, 184, 134, 0.18) !important;
+  color: #ffffff !important;
+}
+
+.greek-form-control::placeholder,
+.form-control::placeholder {
+  color: rgba(212, 203, 192, 0.45) !important;
+}
+
+.form-select option {
+  background: #161412 !important;
+  color: #f7f1e9 !important;
+}
+
+/* Override light inline boxes in blog posts & formality */
+.article-content-card [style*="#faf6f0"],
+.article-content-card [style*="#fbf8f2"],
+.article-content-card [style*="#ffffff"],
+.modal-body[style*="#ffffff"],
+.modal-footer[style*="#faf6f2"],
+.modal-header[style*="#2f0410"] {
+  background: rgba(23, 20, 18, 0.96) !important;
+  color: var(--parian-text) !important;
+  border-color: var(--parian-border) !important;
+}
+
+.invocation-line-item {
+  background: rgba(255, 255, 255, 0.035) !important;
+  border: 1px solid rgba(223, 184, 134, 0.2) !important;
+}
+
+.invocation-line-item:hover {
+  background: rgba(223, 184, 134, 0.09) !important;
+  border-color: rgba(223, 184, 134, 0.45) !important;
+}
+
+.invocation-line-text {
+  color: #faf4ec !important;
+  font-weight: 600 !important;
+  font-family: 'Cinzel', Georgia, serif !important;
+}
+
+.invocation-letter-badge {
+  background: var(--parian-gold-gradient) !important;
+  color: #14110f !important;
+  border-color: var(--parian-gold-bright) !important;
+  font-weight: 800 !important;
+}
+
+/* Formality Flag Salutation & Anthem Lyrics */
+.salute-nav-pills .nav-link {
+  background: rgba(255, 255, 255, 0.04) !important;
+  border: 1px solid var(--parian-border) !important;
+  color: var(--parian-text-secondary) !important;
+  border-radius: 999px !important;
+}
+
+.salute-nav-pills .nav-link.active,
+.salute-nav-pills .nav-link:hover {
+  background: var(--parian-gold-gradient) !important;
+  color: #171310 !important;
+  border-color: var(--parian-gold-bright) !important;
+}
+
+.salute-display-tablet,
+.anthem-lyrics-scroll {
+  background:
+    radial-gradient(circle at top right, rgba(223, 184, 134, 0.08) 0%, transparent 55%),
+    linear-gradient(155deg, rgba(25, 22, 20, 0.95) 0%, rgba(14, 13, 12, 0.98) 100%) !important;
+  border: 1px solid var(--parian-border) !important;
+  border-left: 4px solid var(--parian-gold) !important;
+  color: var(--parian-text) !important;
+}
+
+.salute-text-en,
+.salute-text-si,
+.salute-text-ta {
+  color: #faf4ec !important;
+  font-weight: 500 !important;
+}
+
+.lyrics-stanza {
+  background: rgba(255, 255, 255, 0.035) !important;
+  border-left: 3px solid var(--parian-gold) !important;
+  color: #f3ece2 !important;
+  font-weight: 500 !important;
+}
+
+.btn-anthem-play {
+  background: var(--parian-gold-gradient) !important;
+  color: #171310 !important;
+  border: 1px solid var(--parian-gold-bright) !important;
+  border-radius: 999px !important;
+}
+
+.btn-anthem-play:hover {
+  filter: brightness(1.06);
+  color: #0d0c0b !important;
+}
+
+/* Blog Post, Avenue & Helpline Readability Overrides */
+.golden-hero {
+  background:
+    radial-gradient(circle at 50% 38%, rgba(223, 184, 134, 0.16) 0%, transparent 62%),
+    linear-gradient(180deg, rgba(13, 12, 11, 0.8) 0%, #0d0c0b 100%) !important;
+  color: var(--parian-text) !important;
+}
+
+.photo-caption-bar {
+  background: rgba(20, 18, 16, 0.96) !important;
+  border-top: 1px solid var(--parian-border) !important;
+  color: var(--parian-gold-bright) !important;
+}
+
+.photo-caption-bar i {
+  color: var(--parian-gold) !important;
+}
+
+.avenue-project-title,
+.action-step-title,
+.helpline-card-title {
+  color: #ffffff !important;
+}
+
+.avenue-project-desc,
+.action-step-desc,
+.helpline-card-sub {
+  color: #efe8de !important;
+  font-weight: 500 !important;
+}
+
+.action-icon-wrap {
+  background: rgba(18, 16, 14, 0.95) !important;
+  border: 1px solid rgba(223, 184, 134, 0.5) !important;
+  color: var(--parian-gold) !important;
+}
+
+.btn-helpline-silver {
+  background: var(--parian-gold-gradient) !important;
+  color: #171310 !important;
+  border: 1px solid var(--parian-gold-bright) !important;
+  border-radius: 999px !important;
+}
+
+.helpline-call-btn {
+  font-family: 'Cinzel', Georgia, serif !important;
+}
+
+.fame-crown-badge,
+.article-content-card .badge[style*="var(--maroon-primary)"] {
+  background: rgba(223, 184, 134, 0.12) !important;
+  color: var(--parian-gold-bright) !important;
+  border: 1px solid rgba(223, 184, 134, 0.45) !important;
+}
+
+.article-lead-text {
+  border-left: 3px solid var(--parian-gold) !important;
+}
+
+.maroon-quote-card {
+  border-left: 4px solid var(--parian-gold) !important;
+}
+
+.btn-return-blog {
+  background: rgba(255, 255, 255, 0.06) !important;
+  border: 1px solid rgba(223, 184, 134, 0.38) !important;
+  color: var(--parian-gold-bright) !important;
+}
+
+.btn-return-blog:hover {
+  background: var(--parian-gold-gradient) !important;
+  color: #171310 !important;
+}
+
+/* Map Frame */
+.map-frame-wrap {
+  border: 1px solid var(--parian-border-strong) !important;
+  border-radius: 22px !important;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.72) !important;
+}
+
+.map-frame-wrap iframe {
+  filter: invert(90%) hue-rotate(180deg) saturate(0.75) contrast(0.95);
+}
+
+/* ==========================================================================
+   FOOTER — OBSIDIAN ARCHITECTURAL BASE
+   ========================================================================== */
+
+.temple-base-footer {
+  background:
+    radial-gradient(circle at 20% 0%, rgba(104, 24, 46, 0.12) 0%, transparent 45%),
+    linear-gradient(180deg, #110f0e 0%, #090808 100%) !important;
+  border-top: 1px solid var(--parian-border) !important;
+  color: var(--parian-text-secondary) !important;
+}
+
+.temple-base-footer::before {
+  display: none !important;
+}
+
+.footer-column-pillar {
+  border-left: 1px solid rgba(223, 184, 134, 0.14) !important;
+}
+
+.footer-heading {
+  color: var(--parian-text) !important;
+  letter-spacing: 0.1em !important;
+}
+
+.footer-heading::after {
+  background: var(--parian-gold) !important;
+  height: 2px !important;
+}
+
+.footer-links-list a {
+  color: var(--parian-text-muted) !important;
+  font-size: 0.84rem !important;
+}
+
+.footer-links-list a::before {
+  color: var(--parian-gold) !important;
+}
+
+.footer-links-list a:hover {
+  color: var(--parian-gold-bright) !important;
+}
+
+.footer-stylobate-bottom {
+  background: #050404 !important;
+  border-top: 1px solid rgba(223, 184, 134, 0.12) !important;
+  color: var(--parian-text-muted) !important;
+}
+
+/* ==========================================================================
+   AMBIENT WATERMARKS, STARDUST & LIGHTBOX
+   ========================================================================== */
+
+.roaming-bg-wrapper,
+.roaming-watermark-item,
+.roaming-ambient-orb,
+.delphic-torch-aura {
+  display: none !important;
+}
+
+.scroll-reveal {
+  opacity: 1 !important;
+  transform: none !important;
+  transition: none !important;
+}
+
+.greek-lightbox-modal {
+  background: rgba(8, 7, 7, 0.95) !important;
+}
+
+.lightbox-close-btn {
+  background: #161412 !important;
+  border: 1px solid var(--parian-gold) !important;
+  color: var(--parian-gold-bright) !important;
+}
+
+.lightbox-close-btn:hover {
+  background: var(--parian-gold-gradient) !important;
+  color: #171310 !important;
+}
+
+/* ==========================================================================
+   RESPONSIVE REFINEMENTS
+   ========================================================================== */
+
+@media (max-width: 991.98px) {
+  .parian-side-rail,
+  .parian-orbital-ring.ring-1 {
+    display: none !important;
+  }
+
+  .hero-pantheon.parian-hero-home {
+    text-align: center !important;
+    padding: 54px 16px 46px !important;
+  }
+
+  .parian-hero-socials {
+    justify-content: center;
+  }
+
+  .temple-navbar .navbar-collapse {
+    background: rgba(16, 14, 13, 0.98) !important;
+    border: 1px solid var(--parian-border) !important;
+    border-radius: 16px !important;
+  }
+
+  .temple-navbar .nav-link.active::after,
+  .temple-navbar .nav-link.current-page::after {
+    display: none;
+  }
+
+  .temple-navbar .nav-link.active,
+  .temple-navbar .nav-link.current-page {
+    color: var(--parian-gold-bright) !important;
+    background: rgba(223, 184, 134, 0.12) !important;
+  }
+
+  .temple-navbar .dropdown-menu {
+    background: rgba(24, 21, 19, 0.96) !important;
+    border: 1px solid rgba(223, 184, 134, 0.2) !important;
+  }
+}
+
+/* ==========================================================================
+   ARCHITECTURAL SILK WAVES & FROSTED PRISM MONOLITH BACKDROP (SITE-WIDE)
+   ========================================================================== */
+
+header,
+main,
+section,
+footer {
+  position: relative;
+  z-index: 2;
+}
+
+.temple-navbar {
+  z-index: 1030;
+}
+
+.parian-architectural-bg {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+  opacity: 0.92;
+}
+
+/* Flowing Satin Light Ribbons (GPU-Free Soft Radial Gradients — Zero Blur Lag) */
+.parian-silk-wave {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.parian-silk-wave.wave-1 {
+  width: 95vw;
+  height: 360px;
+  top: 6%;
+  left: -16%;
+  transform: rotate(-16deg);
+  background: radial-gradient(
+    ellipse at center,
+    rgba(223, 184, 134, 0.16) 0%,
+    rgba(130, 26, 56, 0.18) 38%,
+    transparent 72%
+  );
+}
+
+.parian-silk-wave.wave-2 {
+  width: 90vw;
+  height: 340px;
+  top: 42%;
+  right: -18%;
+  transform: rotate(14deg);
+  background: radial-gradient(
+    ellipse at center,
+    rgba(138, 28, 60, 0.2) 0%,
+    rgba(223, 184, 134, 0.14) 40%,
+    transparent 72%
+  );
+}
+
+.parian-silk-wave.wave-3 {
+  width: 88vw;
+  height: 320px;
+  bottom: 2%;
+  left: -10%;
+  transform: rotate(-11deg);
+  background: radial-gradient(
+    ellipse at center,
+    rgba(223, 184, 134, 0.14) 0%,
+    rgba(116, 22, 49, 0.15) 40%,
+    transparent 72%
+  );
+}
+
+/* Architectural Frosted Prism Monoliths & Glowing Hairline Rays */
+.parian-prism-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+@media (max-width: 767.98px) {
+  .parian-architectural-bg {
+    opacity: 0.72;
+  }
+  .parian-silk-wave {
+    filter: blur(42px);
+  }
+}

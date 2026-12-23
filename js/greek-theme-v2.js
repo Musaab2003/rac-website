@@ -120,12 +120,14 @@ document.addEventListener('DOMContentLoaded', function () {
     mosaicItems.forEach(item => {
       item.addEventListener('click', function () {
         const img = this.querySelector('img');
-        const title = this.querySelector('.mosaic-title')?.innerText || 'Rotaract Chronicle';
+        const title = this.querySelector('.mosaic-title')?.innerText || 'Club Photo';
         const tag = this.querySelector('.mosaic-tag')?.innerText || '';
 
         if (img) {
           lightboxImg.src = img.src;
-          lightboxCaption.innerHTML = `<strong>${title}</strong> &bull; <span class="text-muted">${tag}</span>`;
+          lightboxCaption.innerHTML = tag
+            ? `<strong>${title}</strong> &bull; <span class="text-muted">${tag}</span>`
+            : `<strong>${title}</strong>`;
           lightboxModal.classList.add('active');
           document.body.style.overflow = 'hidden';
         }
@@ -162,11 +164,11 @@ document.addEventListener('DOMContentLoaded', function () {
       const submitBtn = this.querySelector('button[type="submit"]');
       const originalText = submitBtn.innerHTML;
 
-      submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin me-2"></i>Inscribing into Scroll...';
+      submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin me-2"></i>Sending...';
       submitBtn.disabled = true;
 
       setTimeout(() => {
-        alert('🏛️ Hail, Noble Leader! Your enlistment has been inscribed into the Sacred Roll of the Rotaract Club of ICBT. Our Council of Archons shall connect with you swiftly.');
+        alert('Thank you! Your interest to join the Rotaract Club of ICBT has been saved. Our team will get back to you soon.');
         joinForm.reset();
         submitBtn.innerHTML = originalText;
         submitBtn.disabled = false;
@@ -195,13 +197,13 @@ document.addEventListener('DOMContentLoaded', function () {
     if (btnWhatsApp) {
       btnWhatsApp.addEventListener('click', function () {
         const { name, phone, email, message } = getFormData();
-        let text = '🏛️ *Inquiry for Rotaract Club of ICBT*\n\n';
-        if (name) text += `*Noble Name:* ${name}\n`;
+        let text = '*Message for Rotaract Club of ICBT*\n\n';
+        if (name) text += `*Name:* ${name}\n`;
         if (email) text += `*Email:* ${email}\n`;
         if (phone) text += `*Phone:* ${phone}\n`;
         if (message) text += `*Message:* ${message}\n`;
         if (!message && !name) {
-          text += 'Hello Rotaract Club of ICBT, I would like to inquire about membership, partnerships, or club activities.';
+          text += 'Hello Rotaract Club of ICBT, I would like to ask about joining or working together.';
         }
         window.open(`https://wa.me/94740860054?text=${encodeURIComponent(text)}`, '_blank');
       });
@@ -211,13 +213,13 @@ document.addEventListener('DOMContentLoaded', function () {
     if (btnEmail) {
       btnEmail.addEventListener('click', function () {
         const { name, phone, email, message } = getFormData();
-        const subject = encodeURIComponent(`Missive from ${name || 'Prospective Member / Partner'} - Rotaract ICBT`);
+        const subject = encodeURIComponent(`Message from ${name || 'Website Visitor'} - Rotaract ICBT`);
         const body = encodeURIComponent(
-          `Noble Council of Rotaract Club of ICBT,\n\n` +
-          `Sender Name: ${name || 'Not provided'}\n` +
+          `Hello Rotaract Club of ICBT,\n\n` +
+          `Name: ${name || 'Not provided'}\n` +
           `Email: ${email || 'Not provided'}\n` +
           `Phone: ${phone || 'Not provided'}\n\n` +
-          `Message:\n${message || 'Greetings! I would like to connect with your club.'}\n`
+          `Message:\n${message || 'Hello! I would like to connect with your club.'}\n`
         );
         window.location.href = `mailto:rotaracticbt@gmail.com?subject=${subject}&body=${body}`;
       });
@@ -235,7 +237,7 @@ document.addEventListener('DOMContentLoaded', function () {
         return;
       }
 
-      submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin me-2"></i>Dispatching Sacred Missive...';
+      submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin me-2"></i>Sending Message...';
       submitBtn.disabled = true;
 
       try {
@@ -244,7 +246,7 @@ document.addEventListener('DOMContentLoaded', function () {
           email: data.email,
           phone: data.phone || 'Not provided',
           message: data.message,
-          _subject: `New Sacred Missive from ${data.name} via racicbt.org`,
+          _subject: `New Message from ${data.name} via racicbt.org`,
           _template: 'table',
           _captcha: 'false'
         };
@@ -269,10 +271,10 @@ document.addEventListener('DOMContentLoaded', function () {
             <div class="alert alert-success border-0 text-white p-4 rounded-3 shadow-lg mt-3" style="background: linear-gradient(135deg, rgba(25, 135, 84, 0.95), rgba(15, 81, 50, 0.95)); border-left: 4px solid #ffffff !important;">
               <div class="d-flex align-items-center gap-2 mb-2">
                 <i class="fas fa-check-circle fs-4 text-warning"></i>
-                <h6 class="fw-bold mb-0 text-white" style="font-family: 'Cinzel', serif; font-size: 1.15rem;">Sacred Missive Dispatched!</h6>
+                <h6 class="fw-bold mb-0 text-white" style="font-family: 'Cinzel', serif; font-size: 1.15rem;">Message Sent!</h6>
               </div>
               <p class="small mb-3 text-light">
-                Thank you, <strong>${safeName}</strong>. Your inquiry has been transmitted directly to the official inbox of the Rotaract Club of ICBT (<strong>rotaracticbt@gmail.com</strong>). The Council of Archons will review your missive and respond to <strong>${safeEmail}</strong> swiftly.
+                Thank you, <strong>${safeName}</strong>. Your message has been sent to the Rotaract Club of ICBT (<strong>rotaracticbt@gmail.com</strong>). Our team will reply to <strong>${safeEmail}</strong> soon.
               </p>
               <div class="d-flex flex-wrap gap-2 pt-2 border-top border-light border-opacity-25">
                 <a href="https://wa.me/94740860054?text=${encodeURIComponent(`Hi, I just submitted an inquiry on your website: ${data.name} (${data.email})`)}" target="_blank" class="btn btn-sm btn-light fw-bold text-success">
@@ -522,74 +524,94 @@ document.addEventListener('DOMContentLoaded', function () {
     }, 1200);
   })();
 
-  // 10. Butter-Smooth Olympian Scroll Reveal Engine (Elements appear gracefully on scroll)
+  // 10. Reveal All Content Immediately (Zero Pop-In / Scroll Glitch)
   (function initOlympianScrollReveal() {
-    const revealTargets = document.querySelectorAll(
-      '.avenue-card, .avenue-project-card, .contact-stele-card, .council-agora-card, ' +
-      '.mosaic-item, .manuscript-card, .leader-coin-card, .avenue-overview-stela, ' +
-      '.section-header, .form-stele-wrapper, .card, .p-4.rounded-3, .p-4.rounded-4'
-    );
-
-    if ('IntersectionObserver' in window) {
-      const revealObserver = new IntersectionObserver((entries, observer) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('revealed');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, {
-        root: null,
-        rootMargin: '0px 0px -40px 0px',
-        threshold: 0.1
-      });
-
-      revealTargets.forEach(el => {
-        el.classList.add('scroll-reveal');
-
-        const col = el.closest('[class*="col-"]');
-        if (col && col.parentNode) {
-          const siblings = Array.from(col.parentNode.children);
-          const index = siblings.indexOf(col);
-          if (index >= 0) {
-            el.style.transitionDelay = ${(index % 4) * 0.12}s;
-          }
-        }
-
-        revealObserver.observe(el);
-      });
-
-      // Failsafe: reveal all targets after 1.8s
-      setTimeout(() => {
-        revealTargets.forEach(el => el.classList.add('revealed'));
-      }, 1800);
-    } else {
-      revealTargets.forEach(el => el.classList.add('revealed'));
-    }
+    document.querySelectorAll('.scroll-reveal').forEach(el => el.classList.add('revealed'));
   })();
 
   // 11. Sacred Hellenic Embers & Delphic Torchlight Engine (Live Ambient Effects)
   (function initHellenicAtmosphere() {
+    // 11.0 Architectural Silk Waves & Frosted Prism Monoliths Background
+    const archBg = document.createElement('div');
+    archBg.className = 'parian-architectural-bg';
+    archBg.setAttribute('aria-hidden', 'true');
+    archBg.innerHTML = `
+      <div class="parian-silk-wave wave-1"></div>
+      <div class="parian-silk-wave wave-2"></div>
+      <div class="parian-silk-wave wave-3"></div>
+      <svg class="parian-prism-svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="prismFillGold" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#DFB886" stop-opacity="0.16"/>
+            <stop offset="45%" stop-color="#6B162F" stop-opacity="0.18"/>
+            <stop offset="100%" stop-color="#0D0C0B" stop-opacity="0.02"/>
+          </linearGradient>
+          <linearGradient id="prismFillWine" x1="100%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#8A1E3D" stop-opacity="0.22"/>
+            <stop offset="55%" stop-color="#DFB886" stop-opacity="0.12"/>
+            <stop offset="100%" stop-color="#0D0C0B" stop-opacity="0.01"/>
+          </linearGradient>
+          <linearGradient id="edgeGlowV" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#F4D9B5" stop-opacity="0"/>
+            <stop offset="25%" stop-color="#F4D9B5" stop-opacity="0.72"/>
+            <stop offset="55%" stop-color="#B84B69" stop-opacity="0.5"/>
+            <stop offset="100%" stop-color="#DFB886" stop-opacity="0"/>
+          </linearGradient>
+          <linearGradient id="edgeGlowH" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#F4D9B5" stop-opacity="0"/>
+            <stop offset="50%" stop-color="#F4D9B5" stop-opacity="0.75"/>
+            <stop offset="100%" stop-color="#B84B69" stop-opacity="0"/>
+          </linearGradient>
+          <linearGradient id="edgeSolidGold" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#F4D9B5" stop-opacity="0.65"/>
+            <stop offset="55%" stop-color="#DFB886" stop-opacity="0.38"/>
+            <stop offset="100%" stop-color="#8A1E3D" stop-opacity="0.25"/>
+          </linearGradient>
+        </defs>
+
+        <!-- Left Folded Prism Monolith (Upper-Left) -->
+        <g opacity="0.88">
+          <polygon points="88,165 215,198 215,610 88,575" fill="url(#prismFillGold)"/>
+          <polygon points="215,198 342,165 342,575 215,610" fill="url(#prismFillWine)"/>
+          <polyline points="88,575 88,165 215,198 342,165 342,575" fill="none" stroke="url(#edgeSolidGold)" stroke-width="1.2"/>
+          <line x1="215" y1="198" x2="215" y2="610" stroke="url(#edgeGlowV)" stroke-width="1.2"/>
+          <!-- Extending Architectural Hairlines -->
+          <line x1="88" y1="45" x2="88" y2="165" stroke="url(#edgeGlowV)" stroke-width="1.1"/>
+          <line x1="175" y1="10" x2="175" y2="188" stroke="url(#edgeGlowV)" stroke-width="1"/>
+          <line x1="0" y1="360" x2="88" y2="360" stroke="url(#edgeGlowH)" stroke-width="1"/>
+          <line x1="0" y1="490" x2="88" y2="490" stroke="url(#edgeGlowH)" stroke-width="0.9"/>
+          <line x1="148" y1="610" x2="148" y2="870" stroke="url(#edgeGlowV)" stroke-width="1.1"/>
+        </g>
+
+        <!-- Right Folded Prism Monolith (Mid-Right) -->
+        <g opacity="0.9">
+          <polygon points="1080,210 1208,244 1208,690 1080,655" fill="url(#prismFillWine)"/>
+          <polygon points="1208,244 1336,210 1336,655 1208,690" fill="url(#prismFillGold)"/>
+          <polyline points="1080,655 1080,210 1208,244 1336,210 1336,655" fill="none" stroke="url(#edgeSolidGold)" stroke-width="1.25"/>
+          <line x1="1208" y1="244" x2="1208" y2="690" stroke="url(#edgeGlowV)" stroke-width="1.25"/>
+          <!-- Extending Architectural Hairlines -->
+          <line x1="1336" y1="0" x2="1336" y2="790" stroke="url(#edgeGlowV)" stroke-width="1.3"/>
+          <line x1="1155" y1="35" x2="1155" y2="230" stroke="url(#edgeGlowV)" stroke-width="1"/>
+          <line x1="1336" y1="385" x2="1440" y2="385" stroke="url(#edgeGlowH)" stroke-width="1.1"/>
+          <line x1="1336" y1="530" x2="1440" y2="530" stroke="url(#edgeGlowH)" stroke-width="0.95"/>
+          <line x1="1336" y1="680" x2="1440" y2="680" stroke="url(#edgeGlowH)" stroke-width="1.15"/>
+        </g>
+
+        <!-- Subtle Center-Back Architectural Pillar Lines -->
+        <g opacity="0.55">
+          <line x1="540" y1="0" x2="540" y2="900" stroke="url(#edgeGlowV)" stroke-width="0.8"/>
+          <line x1="900" y1="0" x2="900" y2="900" stroke="url(#edgeGlowV)" stroke-width="0.8"/>
+          <line x1="420" y1="740" x2="1020" y2="740" stroke="url(#edgeGlowH)" stroke-width="0.8"/>
+        </g>
+      </svg>
+    `;
+    document.body.insertBefore(archBg, document.body.firstChild);
+
     if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
       return;
     }
 
-    // 11a. Delphic Torch Aura (follows cursor smoothly)
-    const torchLayer = document.createElement('div');
-    torchLayer.className = 'delphic-torch-aura';
-    document.body.appendChild(torchLayer);
-
-    let mouseActive = false;
-    window.addEventListener('mousemove', function (e) {
-      document.documentElement.style.setProperty('--torch-x', e.clientX + 'px');
-      document.documentElement.style.setProperty('--torch-y', e.clientY + 'px');
-      if (!mouseActive) {
-        mouseActive = true;
-        torchLayer.style.opacity = '1';
-      }
-    }, { passive: true });
-
-    // 11b. Sacred Olympic Embers Particle Canvas
+    // 11b. Lightweight Stardust Particle Canvas (Zero shadowBlur lag)
     const canvas = document.createElement('canvas');
     canvas.id = 'greek-embers-canvas';
     document.body.appendChild(canvas);
@@ -605,15 +627,14 @@ document.addEventListener('DOMContentLoaded', function () {
       height = canvas.height = window.innerHeight;
     }, { passive: true });
 
-    // Embers count: 28-36 particles (super lightweight, 0 lag, 60fps)
-    const particleCount = Math.min(36, Math.max(18, Math.floor(width / 45)));
+    const particleCount = Math.min(20, Math.max(10, Math.floor(width / 75)));
     const particles = [];
 
     const colors = [
-      'rgba(255, 190, 70, ',  // Olympic Gold
-      'rgba(240, 110, 40, ',  // Sacred Hearth Flame
-      'rgba(255, 235, 180, ', // Warm Starlight
-      'rgba(215, 225, 240, '  // Radiant Silver Spark
+      'rgba(223, 184, 134, ', // Champagne Gold
+      'rgba(244, 217, 181, ', // Ivory Gold Glow
+      'rgba(247, 241, 233, ', // Alabaster Spark
+      'rgba(164, 58, 86, '    // Subtle Whisper Burgundy Spark
     ];
 
     class Ember {
@@ -623,21 +644,20 @@ document.addEventListener('DOMContentLoaded', function () {
       reset(initial = false) {
         this.x = Math.random() * width;
         this.y = initial ? Math.random() * height : height + Math.random() * 20;
-        this.size = Math.random() * 2.2 + 1.2;
-        this.speedY = Math.random() * 0.65 + 0.35;
-        this.speedX = (Math.random() - 0.5) * 0.4;
+        this.size = Math.random() * 1.8 + 1.0;
+        this.speedY = Math.random() * 0.45 + 0.25;
+        this.speedX = (Math.random() - 0.5) * 0.25;
         this.colorPrefix = colors[Math.floor(Math.random() * colors.length)];
-        this.baseAlpha = Math.random() * 0.55 + 0.25;
+        this.baseAlpha = Math.random() * 0.45 + 0.2;
         this.alpha = this.baseAlpha;
         this.sway = Math.random() * Math.PI * 2;
-        this.swaySpeed = Math.random() * 0.02 + 0.01;
+        this.swaySpeed = Math.random() * 0.015 + 0.008;
       }
       update() {
         this.y -= this.speedY;
         this.sway += this.swaySpeed;
-        this.x += this.speedX + Math.sin(this.sway) * 0.35;
+        this.x += this.speedX + Math.sin(this.sway) * 0.25;
 
-        // Fade out near top
         if (this.y < height * 0.18) {
           this.alpha = (this.y / (height * 0.18)) * this.baseAlpha;
         }
@@ -647,14 +667,10 @@ document.addEventListener('DOMContentLoaded', function () {
         }
       }
       draw() {
-        ctx.save();
         ctx.beginPath();
         ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
         ctx.fillStyle = this.colorPrefix + Math.max(0, this.alpha) + ')';
-        ctx.shadowColor = this.colorPrefix + '0.8)';
-        ctx.shadowBlur = this.size * 3;
         ctx.fill();
-        ctx.restore();
       }
     }
 
@@ -678,5 +694,289 @@ document.addEventListener('DOMContentLoaded', function () {
       requestAnimationFrame(loop);
     }
     requestAnimationFrame(loop);
+  })();
+
+  // 12. Antique Parian Side Rail Active Dot Tracking
+  const railDots = document.querySelectorAll('.parian-rail-dot');
+  if (railDots.length > 0) {
+    const sections = Array.from(railDots)
+      .map(dot => document.querySelector(dot.getAttribute('href')))
+      .filter(Boolean);
+
+    const updateRailDots = () => {
+      const scrollPos = window.scrollY + window.innerHeight * 0.35;
+      let activeId = sections[0]?.id;
+      sections.forEach(sec => {
+        if (sec.offsetTop <= scrollPos) {
+          activeId = sec.id;
+        }
+      });
+      railDots.forEach(dot => {
+        dot.classList.toggle('active', dot.getAttribute('href') === `#${activeId}`);
+      });
+    };
+
+    window.addEventListener('scroll', updateRailDots, { passive: true });
+    updateRailDots();
+  }
+
+  // 13. Universal Interactive 3D Mouse-Rotatable Image Elements
+  (function initInteractive3DImages() {
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      return;
+    }
+
+    const containerSelectors = [
+      '.parian-hero-showcase-frame',
+      '.artifact-img-wrap',
+      '.manuscript-img-wrap',
+      '.mosaic-item',
+      '.award-card-img-wrap',
+      '.avenue-card-img-wrap',
+      '.avenue-project-img-wrap',
+      '.blog-img-wrap',
+      '.hero-cover-img-wrap',
+      '.story-inline-photo-box',
+      '.gallery-frame'
+    ];
+
+    const attach3D = (el) => {
+      if (!el || el.dataset.parian3dAttached === 'true') return;
+      el.dataset.parian3dAttached = 'true';
+
+      if (el.parentElement) {
+        el.parentElement.classList.add('parian-3d-stage');
+      }
+      el.classList.add('parian-3d-element');
+
+      let isDragging = false;
+      let hasDragged = false;
+      let startX = 0;
+      let startY = 0;
+      let baseRotX = 0;
+      let baseRotY = 0;
+      let dragRotX = 0;
+      let dragRotY = 0;
+
+      let rafId = null;
+      let pendingRx = 0;
+      let pendingRy = 0;
+      let pendingScale = 1.03;
+
+      const flushTransform = () => {
+        rafId = null;
+        el.style.transform = `perspective(1050px) rotateX(${pendingRx.toFixed(2)}deg) rotateY(${pendingRy.toFixed(2)}deg) scale3d(${pendingScale}, ${pendingScale}, ${pendingScale})`;
+      };
+
+      const applyTransform = (rx, ry, scale = 1.03) => {
+        pendingRx = rx;
+        pendingRy = ry;
+        pendingScale = scale;
+        if (!rafId) {
+          rafId = requestAnimationFrame(flushTransform);
+        }
+      };
+
+      el.addEventListener('pointerdown', (e) => {
+        if (e.button !== 0) return;
+        isDragging = true;
+        hasDragged = false;
+        startX = e.clientX;
+        startY = e.clientY;
+        baseRotX = dragRotX;
+        baseRotY = dragRotY;
+        el.classList.add('is-dragging', 'is-pointer-active');
+        try {
+          el.setPointerCapture(e.pointerId);
+        } catch (_) {}
+      });
+
+      el.addEventListener('pointermove', (e) => {
+        const rect = el.getBoundingClientRect();
+        if (!rect.width || !rect.height) return;
+
+        const gx = ((e.clientX - rect.left) / rect.width) * 100;
+        const gy = ((e.clientY - rect.top) / rect.height) * 100;
+        el.style.setProperty('--glare-x', `${gx.toFixed(1)}%`);
+        el.style.setProperty('--glare-y', `${gy.toFixed(1)}%`);
+
+        if (isDragging) {
+          const dx = e.clientX - startX;
+          const dy = e.clientY - startY;
+          if (Math.abs(dx) > 4 || Math.abs(dy) > 4) {
+            hasDragged = true;
+          }
+          dragRotY = baseRotY + dx * 0.65;
+          dragRotX = baseRotX - dy * 0.65;
+          applyTransform(dragRotX, dragRotY, 1.05);
+        } else {
+          el.classList.add('is-pointer-active');
+          const nx = ((e.clientX - rect.left) / rect.width - 0.5) * 2;
+          const ny = ((e.clientY - rect.top) / rect.height - 0.5) * 2;
+          const tiltX = -ny * 16;
+          const tiltY = nx * 20;
+          applyTransform(dragRotX + tiltX, dragRotY + tiltY, 1.03);
+        }
+      });
+
+      const endDrag = (e) => {
+        if (!isDragging) return;
+        isDragging = false;
+        el.classList.remove('is-dragging');
+        if (e && e.pointerId !== undefined) {
+          try {
+            el.releasePointerCapture(e.pointerId);
+          } catch (_) {}
+        }
+      };
+
+      el.addEventListener('pointerup', endDrag);
+      el.addEventListener('pointercancel', endDrag);
+
+      // Prevent accidental lightbox/link trigger right after a 3D drag spin
+      el.addEventListener('click', (e) => {
+        if (hasDragged) {
+          e.preventDefault();
+          e.stopPropagation();
+          hasDragged = false;
+        }
+      }, true);
+
+      el.addEventListener('mouseleave', () => {
+        if (isDragging) return;
+        if (rafId) {
+          cancelAnimationFrame(rafId);
+          rafId = null;
+        }
+        el.classList.remove('is-pointer-active');
+        dragRotX = 0;
+        dragRotY = 0;
+        el.style.transform = '';
+      });
+    };
+
+    const scanAndAttach = () => {
+      document.querySelectorAll(containerSelectors.join(', ')).forEach(attach3D);
+
+      // Also attach to any standalone content images not already inside a 3D wrapper
+      document.querySelectorAll('img').forEach(img => {
+        if (
+          img.classList.contains('brand-logo-img') ||
+          img.classList.contains('lightbox-img') ||
+          img.classList.contains('author-portrait') ||
+          img.classList.contains('leader-img') ||
+          img.classList.contains('mentor-img') ||
+          img.classList.contains('fame-img') ||
+          img.classList.contains('parian-hero-front-img') ||
+          (img.src && img.src.includes('flagcdn')) ||
+          img.closest('.roaming-watermark-item') ||
+          img.closest('.nike-exploded-stage') ||
+          img.classList.contains('nike-layer') ||
+          img.closest('.temple-navbar') ||
+          img.closest('.temple-base-footer') ||
+          img.closest('.parian-3d-element')
+        ) {
+          return;
+        }
+        attach3D(img);
+      });
+    };
+
+    scanAndAttach();
+
+    if ('MutationObserver' in window) {
+      let scanScheduled = false;
+      const obs = new MutationObserver(() => {
+        if (scanScheduled) return;
+        scanScheduled = true;
+        requestAnimationFrame(() => {
+          scanScheduled = false;
+          scanAndAttach();
+        });
+      });
+      obs.observe(document.body, { childList: true, subtree: true });
+    }
+  })();
+
+  // 14. Scroll-Driven 3D Exploded View Animation for About Nike Sculpture
+  (function initNikeExplodedScroll() {
+    const trigger = document.getElementById('nikeExplodedTrigger');
+    if (!trigger) return;
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      trigger.style.setProperty('--nike-exp', '0');
+      return;
+    }
+
+    let currentExp = 0;
+    let targetExp = 0;
+    let rafHandle = null;
+
+    const computeTarget = () => {
+      const rect = trigger.getBoundingClientRect();
+      const vh = window.innerHeight || 900;
+      const centerY = rect.top + rect.height * 0.5;
+
+      // Begins assembled (0) as #about enters lower viewport (0.98 * vh)
+      // Reaches full 3D explosion (1.0) right as the showcase centers cleanly in view (~0.45 * vh)
+      const raw = (vh * 0.98 - centerY) / (vh * 0.53);
+      const clamped = Math.max(0, Math.min(1, raw));
+      // Smoothstep easing for tactile mechanical assembly/disassembly
+      targetExp = clamped * clamped * (3 - 2 * clamped);
+    };
+
+    const tick = () => {
+      rafHandle = null;
+      const diff = targetExp - currentExp;
+      if (Math.abs(diff) < 0.002) {
+        currentExp = targetExp;
+        trigger.style.setProperty('--nike-exp', currentExp.toFixed(4));
+        return;
+      }
+      currentExp += diff * 0.36;
+      trigger.style.setProperty('--nike-exp', currentExp.toFixed(4));
+      rafHandle = requestAnimationFrame(tick);
+    };
+
+    const scheduleUpdate = () => {
+      computeTarget();
+      if (!rafHandle) {
+        rafHandle = requestAnimationFrame(tick);
+      }
+    };
+
+    window.addEventListener('scroll', scheduleUpdate, { passive: true });
+    window.addEventListener('resize', scheduleUpdate, { passive: true });
+
+    // Subtle pointer tilt that layers on top without overriding scroll explosion
+    let tiltRaf = null;
+    let nextTx = 0;
+    let nextTy = 0;
+    trigger.addEventListener('pointermove', (e) => {
+      const rect = trigger.getBoundingClientRect();
+      if (!rect.width || !rect.height) return;
+      const nx = ((e.clientX - rect.left) / rect.width - 0.5) * 2;
+      const ny = ((e.clientY - rect.top) / rect.height - 0.5) * 2;
+      nextTx = -ny * 7;
+      nextTy = nx * 9;
+      if (!tiltRaf) {
+        tiltRaf = requestAnimationFrame(() => {
+          tiltRaf = null;
+          trigger.style.setProperty('--nike-tilt-x', `${nextTx.toFixed(2)}deg`);
+          trigger.style.setProperty('--nike-tilt-y', `${nextTy.toFixed(2)}deg`);
+        });
+      }
+    }, { passive: true });
+
+    trigger.addEventListener('mouseleave', () => {
+      nextTx = 0;
+      nextTy = 0;
+      trigger.style.setProperty('--nike-tilt-x', '0deg');
+      trigger.style.setProperty('--nike-tilt-y', '0deg');
+    });
+
+    // Initialize state immediately on page load / hash jump
+    computeTarget();
+    currentExp = targetExp;
+    trigger.style.setProperty('--nike-exp', currentExp.toFixed(4));
   })();
 });

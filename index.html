@@ -122,10 +122,11 @@
   <!-- AOS Scroll Animations -->
   <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
   <!-- High Priority Image Preloads for Instant Render -->
-  <link rel="preload" as="image" href="assets/hero-bg.jpg" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/parian-hero-front.jpg" fetchpriority="high">
   <link rel="preload" as="image" href="assets/nav_logo.png" fetchpriority="high">
-  <!-- Custom Greek Mythology Theme CSS (#2f0410, Beige, Silver & Onyx Black) -->
+  <!-- Custom Greek Mythology Theme CSS + Antique Parian Dark Luxury Theme -->
   <link rel="stylesheet" href="css/greek-theme.css">
+  <link rel="stylesheet" href="css/antique-parian.css">
 </head>
 <body>
 
@@ -207,71 +208,98 @@
   </nav>
 
   <!-- ==========================================================================
-       2. HERO SECTION - PANTHEON OF SERVICE (PERFECTLY CENTERED ONYX BLACK LOGO)
+       2. HERO SECTION - BLENDED CLASSICAL HARP & STATUES UNDER NAVBAR
        ========================================================================== -->
-  <header id="hero" class="hero-pantheon text-center">
-    
-    
+  <header id="hero" class="hero-pantheon parian-hero-home">
+    <!-- Front Classical Statues & Golden Harp Scene Blended Under Navbar -->
+    <div class="parian-hero-front-backdrop" aria-hidden="true">
+      <div class="parian-hero-front-scene">
+        <img fetchpriority="high" src="assets/parian-hero-front.jpg" alt="" class="parian-hero-front-img">
+      </div>
+    </div>
+
+    <!-- Subtle Geometric Orbital Rings -->
+    <div class="parian-orbital-rings" aria-hidden="true">
+      <div class="parian-orbital-ring ring-1"></div>
+      <div class="parian-orbital-ring ring-2"></div>
+      <div class="parian-orbital-ring ring-3"></div>
+    </div>
+
+    <!-- Left Vertical Navigation Dots -->
+    <nav class="parian-side-rail d-none d-xl-flex" aria-label="Section progress">
+      <a href="#hero" class="parian-rail-dot active" title="Home"></a>
+      <a href="#about" class="parian-rail-dot" title="About Us"></a>
+      <a href="#chronicle" class="parian-rail-dot" title="Chronicle"></a>
+      <a href="#avenues" class="parian-rail-dot" title="Avenues"></a>
+      <a href="#projects" class="parian-rail-dot" title="Projects"></a>
+      <a href="#manuscripts" class="parian-rail-dot" title="Blog"></a>
+      <a href="#contact-oracle" class="parian-rail-dot" title="Contact"></a>
+    </nav>
 
     <div class="container position-relative z-2">
-      <div class="row justify-content-center">
+      <div class="row justify-content-center text-center mb-5">
         <div class="col-lg-10 col-xl-9 mx-auto">
-          
-
-          <div data-aos="fade-up" data-aos-delay="200">
+          <div data-aos="fade-up" data-aos-delay="100">
             <div class="hero-badge-tag">
-              <i class="fas fa-landmark text-white"></i> Official Website of RAC ICBT &bull; District 3220 &bull; Chartered 2018
+              <i class="fas fa-landmark"></i> Official Website of RAC ICBT &bull; District 3220 &bull; Chartered 2018
             </div>
           </div>
 
-          <h1 class="hero-title" data-aos="fade-up" data-aos-delay="300">
+          <h1 class="hero-title" data-aos="fade-up" data-aos-delay="200">
             Rotaract Club of <span class="silver-accent">ICBT</span>
           </h1>
 
-          <p class="hero-greek-motto" data-aos="fade-up" data-aos-delay="400">
+          <p class="hero-greek-motto mx-auto mb-4" data-aos="fade-up" data-aos-delay="300">
             &ldquo;Fellowship Through Service &bull; Uniting Hearts, Transforming Lives&rdquo;
             <span class="greek-original">Viva La Rotaract</span>
           </p>
 
-          <!-- Engraved Beige Stone, Silver & Crimson CTA Buttons -->
-          <div class="hero-cta-group" data-aos="fade-up" data-aos-delay="500">
+          <!-- Antique Parian Pill CTA Buttons -->
+          <div class="hero-cta-group justify-content-center mb-3" data-aos="fade-up" data-aos-delay="400">
             <a href="#contact-oracle" class="btn btn-greek btn-stone">
-              <i class="fas fa-paper-plane text-dark me-1"></i> Contact Us
+              <i class="fas fa-paper-plane"></i> Contact Us
             </a>
             <a href="#projects" class="btn btn-greek btn-silver">
-              <i class="fas fa-compass"></i> Explore Expeditions
+              <i class="fas fa-compass"></i> See Projects
             </a>
             <a href="#about" class="btn btn-greek btn-crimson">
-              <i class="fas fa-scroll"></i> Sacred Mission
+              <i class="fas fa-heart"></i> About Us
             </a>
           </div>
 
-          <!-- Live Hellenic Stats Counter Ribbon -->
-          <div class="hero-stats-ribbon" data-aos="fade-up" data-aos-delay="600">
-            <div class="row g-3 text-center align-items-center">
-              <div class="col-6 col-md-3 stat-box">
-                <i class="fas fa-hourglass-half stat-icon"></i>
-                <div class="stat-number" data-target="8">8+</div>
-                <p class="stat-label">Years in Service</p>
-              </div>
-              <div class="col-6 col-md-3 stat-box">
-                <i class="fas fa-trophy stat-icon"></i>
-                <div class="stat-number" data-target="150">150+</div>
-                <p class="stat-label">Projects Completed</p>
-              </div>
-              <div class="col-6 col-md-3 stat-box">
-                <i class="fas fa-users-gear stat-icon"></i>
-                <div class="stat-number" data-target="75">75+</div>
-                <p class="stat-label">Active Members</p>
-              </div>
-              <div class="col-6 col-md-3 stat-box">
-                <i class="fas fa-fire-flame-curved stat-icon"></i>
-                <div class="stat-number" data-target="350">350+</div>
-                <p class="stat-label">Volunteer Hours</p>
-              </div>
-            </div>
+          <!-- Minimal Social Icons -->
+          <div class="parian-hero-socials justify-content-center" data-aos="fade-up" data-aos-delay="450">
+            <a href="https://www.instagram.com/rotaracticbt/" target="_blank" class="parian-hero-social-btn" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.linkedin.com/company/rotaract-icbt" target="_blank" class="parian-hero-social-btn" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://www.facebook.com/rotaracticbt" target="_blank" class="parian-hero-social-btn" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.youtube.com/@rotaractcluboficbt5506" target="_blank" class="parian-hero-social-btn" title="YouTube"><i class="fab fa-youtube"></i></a>
           </div>
+        </div>
+      </div>
 
+      <!-- Live Stats Ribbon -->
+      <div class="hero-stats-ribbon" data-aos="fade-up" data-aos-delay="500">
+        <div class="row g-3 text-center align-items-center">
+          <div class="col-6 col-md-3 stat-box">
+            <i class="fas fa-hourglass-half stat-icon"></i>
+            <div class="stat-number" data-target="8">8+</div>
+            <p class="stat-label">Years in Service</p>
+          </div>
+          <div class="col-6 col-md-3 stat-box">
+            <i class="fas fa-trophy stat-icon"></i>
+            <div class="stat-number" data-target="150">150+</div>
+            <p class="stat-label">Projects Completed</p>
+          </div>
+          <div class="col-6 col-md-3 stat-box">
+            <i class="fas fa-users-gear stat-icon"></i>
+            <div class="stat-number" data-target="75">75+</div>
+            <p class="stat-label">Active Members</p>
+          </div>
+          <div class="col-6 col-md-3 stat-box">
+            <i class="fas fa-fire-flame-curved stat-icon"></i>
+            <div class="stat-number" data-target="350">350+</div>
+            <p class="stat-label">Volunteer Hours</p>
+          </div>
         </div>
       </div>
     </div>
@@ -291,8 +319,8 @@
   <section id="about" class="section-padding">
     <div class="container">
       <div class="section-header" data-aos="fade-up">
-        <span class="section-tag">Hellenic Heritage &amp; Purpose</span>
-        <h2 class="section-title">The Sacred Creed</h2>
+        <span class="section-tag">Who We Are</span>
+        <h2 class="section-title">About Our Club</h2>
         <div class="greek-divider">
           <div class="greek-divider-icon">
             <i class="fas fa-seedling"></i>
@@ -301,8 +329,46 @@
           </div>
         </div>
         <p class="section-subtitle">
-          Forged under the sponsorship of the Rotary Club of Cinnamon Gardens, uniting youth in unyielding fellowship and noble service.
+          Sponsored by the Rotary Club of Cinnamon Gardens, bringing students together through friendship and community service.
         </p>
+      </div>
+
+      <!-- Featured Antique Parian About Showcase -->
+      <div class="parian-about-showcase" data-aos="fade-up">
+        <div class="row g-4 g-lg-5 align-items-center">
+          <div class="col-lg-7">
+            <span class="section-tag mb-2 d-block">About Us</span>
+            <h3 class="mb-3" style="font-size: clamp(1.65rem, 3vw, 2.3rem);">Built on Friendship, Ready to Serve</h3>
+            <p class="mb-3">
+              Welcome to the Rotaract Club of ICBT. Started on July 1, 2018 under Rotary International District 3220 and proudly sponsored by the <strong>Rotary Club of Cinnamon Gardens</strong>, we bring together active students and young leaders who want to do good.
+            </p>
+            <p class="mb-4">
+              Through community work, global club friendships, career workshops, and sports, our members turn simple ideas into real help for people in Sri Lanka and the Maldives.
+            </p>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="#contact-oracle" class="btn btn-greek btn-stone">
+                Message Us
+              </a>
+              <a href="about.html" class="btn btn-greek btn-crimson">
+                Read Our Story <i class="fas fa-arrow-right ms-1"></i>
+              </a>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <div class="parian-nike-blend-stage" id="nikeExplodedTrigger">
+              <div class="nike-exploded-stage" aria-label="Winged Victory Holding Golden Laurel Wreath — 3D Exploded Sculpture">
+                <div class="nike-layer nike-layer-blueprint" aria-hidden="true">
+                  <span class="nike-orbit-ring nike-orbit-outer"></span>
+                  <span class="nike-orbit-ring nike-orbit-inner"></span>
+                  <span class="nike-depth-axis"></span>
+                </div>
+                <img decoding="async" src="assets/nike-layer-disc.png" alt="" class="nike-layer nike-layer-disc" aria-hidden="true">
+                <img decoding="async" src="assets/nike-layer-statue.png" alt="Winged Victory Parian Marble Sculpture" class="nike-layer nike-layer-statue">
+                <img decoding="async" src="assets/nike-layer-wreath.png" alt="" class="nike-layer nike-layer-wreath" aria-hidden="true">
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
 
       <div class="row g-4">
@@ -315,17 +381,17 @@
               </div>
               <div>
                 <h4>Who We Are</h4>
-                <small class="text-muted">Chartered July 1, 2018</small>
+                <small class="text-muted">Started July 1, 2018</small>
               </div>
             </div>
-            <p>Chartered on July 1, 2018 under Rotary District 3220 and proudly sponsored by the <strong>Rotary Club of Cinnamon Gardens</strong>, the Rotaract Club of ICBT unites passionate young leaders and scholars.</p>
+            <p>Started on July 1, 2018 under Rotary District 3220 and sponsored by the <strong>Rotary Club of Cinnamon Gardens</strong>, the Rotaract Club of ICBT brings together friendly students and young leaders.</p>
             <p class="mb-0">
-              Together, we build bridges of empathy, drive leadership development, and create lasting community impact across Sri Lanka and the Maldives.
+              Together, we build strong friendships, grow our skills, and help communities in Sri Lanka and the Maldives.
             </p>
           </div>
         </div>
 
-        <!-- Tablet 2: Our Mission (Athena's Wisdom) -->
+        <!-- Tablet 2: Our Mission -->
         <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
           <div class="stone-tablet">
             <div class="stone-tablet-header">
@@ -334,19 +400,19 @@
               </div>
               <div>
                 <h4>Our Mission</h4>
-                <small class="text-muted">The Sacred Quest</small>
+                <small class="text-muted">What We Aim For</small>
               </div>
             </div>
             <p>
-              To transform the vibrant dreams of collegiate youth into sustainable, high-impact actions through dedicated humanitarian service, ethical leadership, and innovation.
+              To turn the energy and ideas of college students into real, useful help for people through honest service, leadership, and teamwork.
             </p>
             <p class="mb-0">
-              We cultivate a crucible of changemakers equipped with the character, skills, and compassion required to uplift vulnerable communities.
+              We help young people grow with good values, practical skills, and kindness so they can support people in need.
             </p>
           </div>
         </div>
 
-        <!-- Tablet 3: Our Vision (Apollo's Light) -->
+        <!-- Tablet 3: Our Vision -->
         <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
           <div class="stone-tablet">
             <div class="stone-tablet-header">
@@ -355,27 +421,27 @@
               </div>
               <div>
                 <h4>Our Vision</h4>
-                <small class="text-muted">The Horizon Ahead</small>
+                <small class="text-muted">Looking Ahead</small>
               </div>
             </div>
             <p>
-              To illuminate the world through collective fellowship and demonstrate the transformative power of youth-led Rotary action.
+              To make the world a better place through friendship and youth-led Rotary service.
             </p>
             <p class="mb-0">
-              We envision a future where borders dissolve in global solidarity, where every aspiring soul finds empowerment, and where "Service Above Self" is our guiding constellation.
+              We hope to see young people from different places working together, helping each other grow, and living by &ldquo;Service Above Self&rdquo;.
             </p>
           </div>
         </div>
       </div>
 
-      <!-- Historical Inscription Quote -->
+      <!-- Quote Box -->
       <div class="row mt-5" data-aos="zoom-in" data-aos-delay="200">
         <div class="col-lg-10 mx-auto">
           <div class="parchment-scroll text-center">
             <p class="greek-motto fs-5 text-dark mb-2">
-              &ldquo;You have proved that when individuals come together under a sacred oath of service, wondrous triumphs unfold. That is the bedrock upon which noble nations stand.&rdquo;
+              &ldquo;When people come together to help others, great things happen. That is how strong and caring communities are built.&rdquo;
             </p>
-            <span class="fw-bold text-uppercase letter-spacing-1 text-muted small">&mdash; Rotaract &amp; Rotary International Ethos</span>
+            <span class="fw-bold text-uppercase letter-spacing-1 text-muted small">&mdash; Rotaract &amp; Rotary International Values</span>
           </div>
         </div>
       </div>
@@ -388,15 +454,15 @@
   <section id="chronicle" class="section-padding bg-light position-relative">
     <div class="container">
       <div class="section-header" data-aos="fade-up">
-        <span class="section-tag">Annals of Time</span>
-        <h2 class="section-title">The Greek Chronicle</h2>
+        <span class="section-tag">Club Timeline</span>
+        <h2 class="section-title">Our Journey</h2>
         <div class="greek-divider">
           <div class="greek-divider-icon">
             <i class="fas fa-monument"></i>
           </div>
         </div>
         <p class="section-subtitle">
-          Epochs of leadership, resilience, and fellowship recorded in the annals of District 3220.
+          How our club grew year by year in District 3220 since 2018.
         </p>
       </div>
 
@@ -407,10 +473,10 @@
             <i class="fas fa-flag"></i>
           </div>
           <div class="chronicle-card">
-            <span class="chronicle-year">2018 &ndash; 2019 &bull; The Genesis</span>
-            <h5 class="fw-bold" style="color: var(--greek-crimson);">Charter &amp; Foundation</h5>
+            <span class="chronicle-year">2018 &ndash; 2019 &bull; Year 1</span>
+            <h5 class="fw-bold" style="color: var(--greek-crimson);">Club Start &amp; Charter</h5>
             <p class="text-muted small mb-0">
-              The Rotaract Club of ICBT was officially consecrated on July 1, 2018. Rtr. Shameen Samarawickrema was installed as charter president, setting a high standard for service.
+              The Rotaract Club of ICBT officially started on July 1, 2018. Rtr. Shameen Samarawickrema served as our first President and set a strong start for service.
             </p>
           </div>
         </div>
@@ -421,10 +487,10 @@
             <i class="fas fa-award"></i>
           </div>
           <div class="chronicle-card">
-            <span class="chronicle-year">2019 &ndash; 2020 &bull; Ascendance</span>
-            <h5 class="fw-bold" style="color: var(--greek-crimson);">District Emergence &amp; Gold Honors</h5>
+            <span class="chronicle-year">2019 &ndash; 2020 &bull; Growing Strong</span>
+            <h5 class="fw-bold" style="color: var(--greek-crimson);">Best New Club &amp; Awards</h5>
             <p class="text-muted small mb-0">
-              Celebrated as one of the best emerging clubs in District 3220. Rtr. Methmi Pinnagoda was awarded the Golden Award for Best Secretary.
+              Named one of the best new clubs in District 3220. Rtr. Methmi Pinnagoda won the Gold Award for Best Secretary.
             </p>
           </div>
         </div>
@@ -435,10 +501,10 @@
             <i class="fas fa-shield"></i>
           </div>
           <div class="chronicle-card">
-            <span class="chronicle-year">2020 &ndash; 2021 &bull; Fortitude</span>
-            <h5 class="fw-bold" style="color: var(--greek-crimson);">Virtual Conquests &amp; PETS/SETS</h5>
+            <span class="chronicle-year">2020 &ndash; 2021 &bull; Staying Active</span>
+            <h5 class="fw-bold" style="color: var(--greek-crimson);">Online Events &amp; PETS/SETS</h5>
             <p class="text-muted small mb-0">
-              Led by Rtr. PP. Basharath Isamath, the club conquered pandemic barriers with virtual initiatives, successfully hosting PETS &amp; SETS 2020.
+              Led by Rtr. PP. Basharath Isamath, our club stayed active during the pandemic with online events and proudly hosted PETS &amp; SETS 2020.
             </p>
           </div>
         </div>
@@ -449,38 +515,38 @@
             <i class="fas fa-star"></i>
           </div>
           <div class="chronicle-card">
-            <span class="chronicle-year">2021 &ndash; 2022 &bull; Diversity</span>
-            <h5 class="fw-bold" style="color: var(--greek-crimson);">District Citation &amp; Inclusion</h5>
+            <span class="chronicle-year">2021 &ndash; 2022 &bull; Teamwork</span>
+            <h5 class="fw-bold" style="color: var(--greek-crimson);">District Award &amp; Inclusion</h5>
             <p class="text-muted small mb-0">
-              Led by Rtr. PP. Tashya Wickramarachchi, championing female empowerment, diversity, and winning the Bronze District Citation.
+              Led by Rtr. PP. Tashya Wickramarachchi, focusing on women&rsquo;s empowerment and equal chances for all, winning the Bronze District Citation.
             </p>
           </div>
         </div>
 
-        <!-- 2023-2024 Triumph -->
+        <!-- 2023-2024 Projects -->
         <div class="chronicle-node left" data-aos="fade-right">
           <div class="chronicle-column-marker">
             <i class="fas fa-fire"></i>
           </div>
           <div class="chronicle-card">
-            <span class="chronicle-year">2023 &ndash; 2024 &bull; Transformation</span>
-            <h5 class="fw-bold" style="color: var(--greek-crimson);">36 Triumphs &amp; UGRAM Recognition</h5>
+            <span class="chronicle-year">2023 &ndash; 2024 &bull; Big Year</span>
+            <h5 class="fw-bold" style="color: var(--greek-crimson);">36 Projects &amp; Recognition</h5>
             <p class="text-muted small mb-0">
-              Under Rtr. PP. Umar Shafeek with theme "Transforming Lives, Uniting Hearts", completing 36 impactful projects including the Korean Fusion Festival.
+              Led by Rtr. PP. Umar Shafeek under the theme &ldquo;Transforming Lives, Uniting Hearts&rdquo;, finishing 36 helpful projects including the Korean Fusion Festival.
             </p>
           </div>
         </div>
 
-        <!-- 2024-2027 Golden Era -->
+        <!-- 2024-2027 Current Era -->
         <div class="chronicle-node right" data-aos="fade-left">
           <div class="chronicle-column-marker">
             <i class="fas fa-crown"></i>
           </div>
           <div class="chronicle-card">
-            <span class="chronicle-year">2024 &ndash; 2027 &bull; The Golden Era</span>
-            <h5 class="fw-bold" style="color: var(--greek-crimson);">Global Expansion &amp; Youth Leadership</h5>
+            <span class="chronicle-year">2024 &ndash; 2027 &bull; Today</span>
+            <h5 class="fw-bold" style="color: var(--greek-crimson);">Global Friends &amp; Student Leaders</h5>
             <p class="text-muted small mb-0">
-              Led by Rtr. PP. Afzal Rawsdeen (2024&ndash;25), Rtr. IPP. Dinya Himasari (2025&ndash;26), and President Rtr. Eveen Abraham (2026&ndash;27) &mdash; driving major community welfare initiatives, international linkages, and dynamic youth forums.
+              Led by Rtr. PP. Afzal Rawsdeen (2024&ndash;25), Rtr. IPP. Dinya Himasari (2025&ndash;26), and President Rtr. Eveen Abraham (2026&ndash;27) &mdash; doing community projects, making global friends, and guiding student leaders.
             </p>
           </div>
         </div>
@@ -497,117 +563,117 @@
   <section id="avenues" class="section-padding">
     <div class="container">
       <div class="section-header" data-aos="fade-up">
-        <span class="section-tag">The Guardians of Service</span>
-        <h2 class="section-title">Six Spartan Shields</h2>
+        <span class="section-tag">Areas of Work</span>
+        <h2 class="section-title">Six Avenues of Service</h2>
         <div class="greek-divider">
           <div class="greek-divider-icon">
             <i class="fas fa-shield-halved"></i>
           </div>
         </div>
         <p class="section-subtitle">
-          Six pillars aligned with classical Hellenic archetypes, each wielding distinct strengths in service of humanity.
+          Six main teams where our members plan events, learn skills, and help people.
         </p>
       </div>
 
       <div class="row g-4 justify-content-center">
-        <!-- Shield 1: Community Service (Hercules) -->
+        <!-- Avenue 1: Community Service -->
         <div class="col-md-6 col-lg-4 shield-card-wrap" data-aos="zoom-in" data-aos-delay="100">
           <div class="shield-card">
             <div class="shield-medallion">
               <i class="fas fa-hand-holding-heart"></i>
             </div>
-            <span class="shield-god-archetype">Hercules &bull; Fortitude</span>
+            <span class="shield-god-archetype">Helping People</span>
             <h4 class="shield-title">Community Service</h4>
             <p class="shield-desc">
-              Direct humanitarian aid, rural education drives, health camps, and environmental stewardship uplifting underprivileged populations across the island.
+              Giving food and school supplies, running health camps, and caring for nature and people across Sri Lanka.
             </p>
             <a href="commiunityserv.html" class="btn btn-greek btn-stone btn-sm">
-              Explore Quests <i class="fas fa-arrow-right ms-1"></i>
+              See Projects <i class="fas fa-arrow-right ms-1"></i>
             </a>
           </div>
         </div>
 
-        <!-- Shield 2: International Service (Hermes) -->
+        <!-- Avenue 2: International Service -->
         <div class="col-md-6 col-lg-4 shield-card-wrap" data-aos="zoom-in" data-aos-delay="200">
           <div class="shield-card">
             <div class="shield-medallion">
               <i class="fas fa-globe-americas"></i>
             </div>
-            <span class="shield-god-archetype">Hermes &bull; Global Kinship</span>
+            <span class="shield-god-archetype">Global Friends</span>
             <h4 class="shield-title">International Service</h4>
             <p class="shield-desc">
-              Twin-club partnerships, cross-cultural youth exchanges, and global peace forums connecting our club with Rotaract families spanning 40+ countries.
+              Partnering with clubs abroad, sharing cultures, and joining online youth events across 40+ countries.
             </p>
             <a href="internationalser.html" class="btn btn-greek btn-stone btn-sm">
-              Global Alliances <i class="fas fa-arrow-right ms-1"></i>
+              See Global Work <i class="fas fa-arrow-right ms-1"></i>
             </a>
           </div>
         </div>
 
-        <!-- Shield 3: Professional Development (Athena) -->
+        <!-- Avenue 3: Professional Development -->
         <div class="col-md-6 col-lg-4 shield-card-wrap" data-aos="zoom-in" data-aos-delay="300">
           <div class="shield-card">
             <div class="shield-medallion">
               <i class="fas fa-brain"></i>
             </div>
-            <span class="shield-god-archetype">Athena &bull; Wisdom &amp; Strategy</span>
+            <span class="shield-god-archetype">Career &amp; Skills</span>
             <h4 class="shield-title">Professional Dev</h4>
             <p class="shield-desc">
-              Executive masterclasses, resume clinics, industry mentorship sessions, and entrepreneurship bootcamps preparing youth for future leadership.
+              Career workshops, CV help, talks from experts, and business sessions that prepare students for work.
             </p>
             <a href="profetionald.html" class="btn btn-greek btn-stone btn-sm">
-              Seek Wisdom <i class="fas fa-arrow-right ms-1"></i>
+              See Workshops <i class="fas fa-arrow-right ms-1"></i>
             </a>
           </div>
         </div>
 
-        <!-- Shield 4: Club Service (Hestia) -->
+        <!-- Avenue 4: Club Service -->
         <div class="col-md-6 col-lg-4 shield-card-wrap" data-aos="zoom-in" data-aos-delay="400">
           <div class="shield-card">
             <div class="shield-medallion">
               <i class="fas fa-fire-burner"></i>
             </div>
-            <span class="shield-god-archetype">Hestia &bull; The Hearth</span>
+            <span class="shield-god-archetype">Club Friendship</span>
             <h4 class="shield-title">Club Service</h4>
             <p class="shield-desc">
-              Fostering lifelong brotherhood and sisterhood, organizing bonding retreats, fellowship nights, installations, and internal talent celebrations.
+              Building strong friendships through fun meetups, team outings, club ceremonies, and member events.
             </p>
             <a href="clubservice.html" class="btn btn-greek btn-stone btn-sm">
-              The Brotherhood <i class="fas fa-arrow-right ms-1"></i>
+              See Club Life <i class="fas fa-arrow-right ms-1"></i>
             </a>
           </div>
         </div>
 
-        <!-- Shield 5: Public Relations (Apollo) -->
+        <!-- Avenue 5: Public Relations -->
         <div class="col-md-6 col-lg-4 shield-card-wrap" data-aos="zoom-in" data-aos-delay="500">
           <div class="shield-card">
             <div class="shield-medallion">
               <i class="fas fa-bullhorn"></i>
             </div>
-            <span class="shield-god-archetype">Apollo &bull; Voice of Light</span>
+            <span class="shield-god-archetype">Media &amp; Updates</span>
             <h4 class="shield-title">Public Relations</h4>
             <p class="shield-desc">
-              Amplifying the club&rsquo;s triumphs through striking visual media, press releases, digital journalism, and storytelling that inspires youth action.
+              Sharing our club&rsquo;s story through creative posters, videos, social media, and photos that inspire others.
             </p>
             <a href="pr.html" class="btn btn-greek btn-stone btn-sm">
-              The Herald <i class="fas fa-arrow-right ms-1"></i>
+              See Media Work <i class="fas fa-arrow-right ms-1"></i>
             </a>
           </div>
         </div>
 
-        <!-- Shield 6: Sports & Recreation (Nike) -->
+        <!-- Avenue 6: Sports & Recreation -->
         <div class="col-md-6 col-lg-4 shield-card-wrap" data-aos="zoom-in" data-aos-delay="600">
           <div class="shield-card">
             <div class="shield-medallion">
               <i class="fas fa-medal"></i>
             </div>
-            <span class="shield-god-archetype">Nike &bull; Victory &amp; Vigour</span>
+            <span class="shield-god-archetype">Sports &amp; Fun</span>
             <h4 class="shield-title">Sports &amp; Recreation</h4>
             <p class="shield-desc">
-              Promoting holistic wellness, competitive athletic tournaments (basketball, cricket, futsal), and outdoor wellness challenges across campuses.
+              Keeping members healthy and active with fun matches in basketball, cricket, futsal, and outdoor games.
             </p>
             <a href="sportsrecreation.html" class="btn btn-greek btn-stone btn-sm">
-              The Arena <i class="fas fa-arrow-right ms-1"></i>
+              See Sports <i class="fas fa-arrow-right ms-1"></i>
             </a>
           </div>
         </div>
@@ -621,50 +687,83 @@
   <section id="projects" class="section-padding bg-light">
     <div class="container">
       <div class="section-header" data-aos="fade-up">
-        <span class="section-tag">Grand Expeditions</span>
-        <h2 class="section-title">Museum of Deeds</h2>
+        <span class="section-tag">Club Events</span>
+        <h2 class="section-title">Events &amp; Projects</h2>
         <div class="greek-divider">
           <div class="greek-divider-icon">
             <i class="fas fa-monument"></i>
           </div>
         </div>
         <p class="section-subtitle">
-          Curated records of our ongoing, upcoming, and triumphant community expeditions.
+          Highlights of our key club events and upcoming activities.
         </p>
       </div>
 
       <!-- Filter Buttons -->
       <div class="museum-filter-bar" data-aos="fade-up" data-aos-delay="100">
-        <button class="filter-btn active" data-filter="all"><i class="fas fa-monument me-1"></i> Featured Expedition</button>
-        <button class="filter-btn" data-filter="installation">9th Installation</button>
+        <button class="filter-btn active" data-filter="all"><i class="fas fa-monument me-1"></i> Featured Project</button>
+        <button class="filter-btn" data-filter="arunalu">Arunalu Sinaha &ndash; Phase 03</button>
       </div>
 
       <div class="row g-4 justify-content-center" id="artifactGrid">
-        <!-- 9th Installation Ceremony Box Card -->
-        <div class="col-md-8 col-lg-5 col-xl-4 artifact-item" data-category="installation" data-aos="fade-up" data-aos-delay="100">
-          <div class="artifact-frame">
-            <div class="artifact-img-wrap" style="height: 400px; background: #28030d; position: relative; display: flex; align-items: center; justify-content: center;">
-              <img fetchpriority="high" decoding="async" src="assets/installation_9th.jpg" alt="9th Installation Ceremony" style="max-width: 100%; max-height: 100%; object-fit: contain; display: block; margin: 0 auto; object-position: center center;">
-              <span class="artifact-status-badge"><i class="fas fa-crown me-1 text-warning"></i> 9th Installation</span>
-            </div>
-            <div class="artifact-plaque">
-              <span class="artifact-category">Ceremonial Milestone &bull; 2026&ndash;27</span>
-              <h4 class="artifact-title">9th Installation Ceremony</h4>
-              <p class="text-muted fst-italic small mb-2">&ldquo;Nine Years of Legacy. A Future of Impact. &#10024;&rdquo;</p>
-              <p class="artifact-desc">
-                We invite you to join us in welcoming our new Board of Directors as they embark on a new journey of leadership, fellowship, and lasting impact.
-              </p>
-              <div class="artifact-meta">
-                <span><i class="fas fa-calendar-day text-danger me-1"></i> 14th Nov 2026</span>
-                <span><i class="fas fa-clock text-warning me-1"></i> 5:00 PM Onwards</span>
+        <!-- Arunalu Sinaha – Phase 03 Featured Project Card -->
+        <div class="col-lg-11 col-xl-10 artifact-item" data-category="arunalu" data-aos="fade-up" data-aos-delay="100">
+          <div class="artifact-frame arunalu-feature-card">
+            <div class="row g-0 align-items-stretch">
+              <div class="col-md-5 d-flex">
+                <div class="artifact-img-wrap arunalu-poster-wrap w-100">
+                  <img fetchpriority="high" decoding="async" src="assets/arunalu-sinaha-phase3.jpg" alt="Arunalu Sinaha – Phase 03 School Bag Donation Project" class="arunalu-poster-img">
+                </div>
               </div>
-              <div class="artifact-meta mb-3">
-                <span><i class="fas fa-location-dot text-primary me-1"></i> ICBT Amphitheatre</span>
-                <span><i class="fas fa-user-tie text-success me-1"></i> Formal Wear</span>
+              <div class="col-md-7 d-flex">
+                <div class="artifact-plaque arunalu-plaque d-flex flex-column justify-content-between w-100">
+                  <div>
+                    <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
+                      <span class="artifact-category mb-0">Community Service &bull; Ongoing Initiative</span>
+                      <span class="arunalu-bag-pill"><i class="fas fa-backpack me-1 text-warning"></i> LKR 1,000 / Bag</span>
+                    </div>
+                    <h4 class="artifact-title mb-2">Arunalu Sinaha &ndash; Phase 03</h4>
+                    <p class="fst-italic small mb-3" style="color: var(--parian-gold-bright);">
+                      Every child deserves the opportunity to step into the future with confidence. &#127890;
+                    </p>
+                    <p class="artifact-desc mb-2">
+                      Through <strong>Arunalu Sinaha &ndash; Phase 03</strong>, we aim to make the educational journey of children a little brighter by providing them with school bags filled with hope and opportunity.
+                    </p>
+                    <p class="artifact-desc mb-3">
+                      Each school bag is worth <strong>LKR 1,000</strong>, and every contribution, big or small, brings us one step closer to making this initiative a success.
+                    </p>
+
+                    <div class="artifact-meta mb-3">
+                      <span><i class="fas fa-calendar-day text-danger me-1"></i> 22nd January</span>
+                      <span><i class="fas fa-clock text-warning me-1"></i> 8:00 AM Onwards</span>
+                      <span><i class="fas fa-location-dot text-info me-1"></i> Jayanthi Vidyalaya, Colombo 14</span>
+                    </div>
+
+                    <div class="arunalu-bank-box mb-3">
+                      <div class="arunalu-bank-heading"><i class="fas fa-building-columns me-2"></i>Bank Details</div>
+                      <ul class="arunalu-bank-list mb-0">
+                        <li><span>Account Name:</span> <strong>Musaab Yoosoof</strong></li>
+                        <li><span>Bank:</span> <strong>Commercial Bank</strong></li>
+                        <li><span>Account Number:</span> <strong>8030832257</strong></li>
+                        <li><span>Payment Description:</span> <strong>ARUNALU_NAME</strong></li>
+                      </ul>
+                    </div>
+
+                    <p class="small mb-3" style="color: var(--parian-text-muted);">
+                      Be a part of their journey. Help us pack their future, one bag at a time! &#128156;
+                    </p>
+                  </div>
+
+                  <div class="d-flex flex-column flex-sm-row gap-2">
+                    <a href="https://wa.me/94740860054?text=Hi%20Rotaract%20ICBT%2C%20I%20would%20like%20to%20contribute%20to%20Arunalu%20Sinaha%20-%20Phase%2003." target="_blank" class="btn btn-greek btn-silver btn-sm flex-fill py-2 text-center">
+                      <i class="fab fa-whatsapp me-1 text-success"></i> Send Receipt / Donate
+                    </a>
+                    <a href="#contact-oracle" class="btn btn-greek btn-stone btn-sm flex-fill py-2 text-center">
+                      <i class="fas fa-hand-holding-heart me-1"></i> Contact Club Team
+                    </a>
+                  </div>
+                </div>
               </div>
-              <a href="https://forms.gle/diVFTfjKJkexkHnu7" target="_blank" class="btn btn-greek btn-silver btn-sm w-100 py-2">
-                Register for Ceremony <i class="fas fa-arrow-up-right-from-square ms-1"></i>
-              </a>
             </div>
           </div>
         </div>
@@ -678,15 +777,15 @@
   <section id="manuscripts" class="section-padding bg-white">
     <div class="container">
       <div class="section-header" data-aos="fade-up">
-        <span class="section-tag">Written Chronicles</span>
-        <h2 class="section-title">Blog Chronicles</h2>
+        <span class="section-tag">Club Stories</span>
+        <h2 class="section-title">Our Blog</h2>
         <div class="greek-divider">
           <div class="greek-divider-icon">
             <i class="fas fa-feather-pointed"></i>
           </div>
         </div>
         <p class="section-subtitle">
-          Stories, reflections, and philosophical insights penned by the scribes and leaders of Rotaract ICBT.
+          Simple stories, event recaps, and thoughts written by our members.
         </p>
       </div>
 
@@ -701,10 +800,10 @@
               <span class="manuscript-date"><i class="fas fa-handshake me-1"></i> Club Service &bull; Sep 28, 2026</span>
               <h4 class="manuscript-title">Golden Hour 2.0: Where Time Slowed Down</h4>
               <p class="manuscript-snippet">
-                Golden Hour 2.0 gave us an evening where we could step away from our routines, relax, and spend time together as a club without worrying about what came next.
+                Golden Hour 2.0 gave us a relaxing evening to take a break from busy days and enjoy time together as friends.
               </p>
               <a href="blogPost5.html" class="btn btn-greek btn-stone btn-sm mt-auto">
-                Read Chronicle <i class="fas fa-arrow-right ms-1"></i>
+                Read Story <i class="fas fa-arrow-right ms-1"></i>
               </a>
             </div>
           </div>
@@ -714,35 +813,35 @@
         <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
           <div class="manuscript-card">
             <div class="manuscript-img-wrap">
-              <img loading="lazy" decoding="async" src="assets/community/commi6.jfif" alt="Pawsitive Impact Humane Welfare">
+              <img loading="lazy" decoding="async" src="assets/community/commi6.jfif" alt="Pawsitive Impact Animal Care">
             </div>
             <div class="manuscript-body">
               <span class="manuscript-date"><i class="fas fa-paw me-1"></i> Community Service &bull; Nov 5, 2025</span>
-              <h4 class="manuscript-title">Pawsitive Impact: Humane Welfare</h4>
+              <h4 class="manuscript-title">Pawsitive Impact: Caring for Street Animals</h4>
               <p class="manuscript-snippet">
-                Strengthening community responsibility through animal shelter support, rabies vaccinations, feeding drives, and compassionate care for street animals.
+                Feeding street animals, helping animal shelters, supporting vaccines, and showing kindness to animals in our town.
               </p>
               <a href="blogPost4.html" class="btn btn-greek btn-stone btn-sm mt-auto">
-                Read Chronicle <i class="fas fa-arrow-right ms-1"></i>
+                Read Story <i class="fas fa-arrow-right ms-1"></i>
               </a>
             </div>
           </div>
         </div>
 
-        <!-- Blog 3: Sacred Donations & Relief Mission -->
+        <!-- Blog 3: Donations & Help -->
         <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
           <div class="manuscript-card">
             <div class="manuscript-img-wrap">
-              <img loading="lazy" decoding="async" src="assets/gallery/IMG-20251019-WA0035.jpg" alt="Sacred Donations & Relief Mission">
+              <img loading="lazy" decoding="async" src="assets/gallery/IMG-20251019-WA0035.jpg" alt="Donations and Help">
             </div>
             <div class="manuscript-body">
               <span class="manuscript-date"><i class="fas fa-heart me-1"></i> Community Service &bull; Oct 19, 2025</span>
-              <h4 class="manuscript-title">Sacred Donations &amp; Relief Mission</h4>
+              <h4 class="manuscript-title">Donations &amp; Community Help</h4>
               <p class="manuscript-snippet">
-                Delivering essential educational supplies, nutrition packages, and humanitarian care to underserved schools and vulnerable families in rural regions.
+                Giving school books, food packs, and daily needs to rural schools and families who need extra support.
               </p>
               <a href="blogPost3.html" class="btn btn-greek btn-stone btn-sm mt-auto">
-                Read Chronicle <i class="fas fa-arrow-right ms-1"></i>
+                Read Story <i class="fas fa-arrow-right ms-1"></i>
               </a>
             </div>
           </div>
@@ -758,16 +857,16 @@
               <span class="manuscript-date"><i class="fas fa-graduation-cap me-1"></i> Professional Development &bull; Aug 12, 2025</span>
               <h4 class="manuscript-title">International Youth Day Celebration</h4>
               <p class="manuscript-snippet">
-                Mobilizing collegiate youth through interactive workshops, leadership forums, and high-impact social initiatives across our community.
+                Bringing young people together for helpful workshops, leadership talks, and fun community activities.
               </p>
               <a href="blogPost1.html" class="btn btn-greek btn-stone btn-sm mt-auto">
-                Read Chronicle <i class="fas fa-arrow-right ms-1"></i>
+                Read Story <i class="fas fa-arrow-right ms-1"></i>
               </a>
             </div>
           </div>
         </div>
 
-        <!-- Blog 5: International Friendship Day Conclave -->
+        <!-- Blog 5: International Friendship Day -->
         <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="500">
           <div class="manuscript-card">
             <div class="manuscript-img-wrap">
@@ -775,12 +874,12 @@
             </div>
             <div class="manuscript-body">
               <span class="manuscript-date"><i class="fas fa-users me-1"></i> Club Service &bull; Jul 30, 2025</span>
-              <h4 class="manuscript-title">International Friendship Day Conclave</h4>
+              <h4 class="manuscript-title">International Friendship Day Gathering</h4>
               <p class="manuscript-snippet">
-                Discover the bonds of eternal camaraderie that unite Rotaract members across campuses, forging lifelong partnerships and leadership synergy.
+                Celebrating the strong friendships that connect Rotaract members across campuses and build teamwork.
               </p>
               <a href="blogPost2.html" class="btn btn-greek btn-stone btn-sm mt-auto">
-                Read Chronicle <i class="fas fa-arrow-right ms-1"></i>
+                Read Story <i class="fas fa-arrow-right ms-1"></i>
               </a>
             </div>
           </div>
@@ -789,151 +888,76 @@
 
       <div class="text-center mt-5" data-aos="fade-up">
         <a href="blog.html" class="btn btn-greek btn-crimson">
-          <i class="fas fa-scroll me-2"></i> Visit The Grand Library (All Blogs)
+          <i class="fas fa-book-open me-2"></i> Read All Blogs
         </a>
       </div>
     </div>
   </section>
 
-
   <!-- ==========================================================================
-       8. TESTIMONIALS - STONE INSCRIBED STELAE
-       ========================================================================== -->
-  <section class="section-padding bg-light">
-    <div class="container">
-      <div class="section-header" data-aos="fade-up">
-        <span class="section-tag">Voices of Wisdom</span>
-        <h2 class="section-title">Inscriptions of Praise</h2>
-        <div class="greek-divider">
-          <div class="greek-divider-icon">
-            <i class="fas fa-quote-left"></i>
-          </div>
-        </div>
-        <p class="section-subtitle">
-          Endorsements engraved on ancient tablets of tribute from global dignitaries and Rotary guides.
-        </p>
-      </div>
-
-      <div class="row g-4">
-        <!-- Testimonial 1: UN Secretary -->
-        <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
-          <div class="testimonial-stele">
-            <p class="testimonial-quote">
-              &ldquo;Rotarians and Rotaractors perform remarkable work. You actively champion peace and help the United Nations attain its global sustainable development goals.&rdquo;
-            </p>
-            <div class="testimonial-author">
-              <img loading="lazy" decoding="async" src="assets/icon.png" alt="United Nations" class="author-portrait">
-              <div>
-                <h6 class="author-name">Ban Ki-moon</h6>
-                <p class="author-role">Former UN Secretary-General</p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Testimonial 2: Prime Minister -->
-        <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
-          <div class="testimonial-stele">
-            <p class="testimonial-quote">
-              &ldquo;You prove that when collegiate youth unite with selfless vision, magnificent wonders occur. That is the true pillar upon which great communities stand.&rdquo;
-            </p>
-            <div class="testimonial-author">
-              <img loading="lazy" decoding="async" src="assets/icon.png" alt="Justin Trudeau" class="author-portrait">
-              <div>
-                <h6 class="author-name">Justin Trudeau</h6>
-                <p class="author-role">Prime Minister of Canada</p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Testimonial 3: Rotary District 3220 -->
-        <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
-          <div class="testimonial-stele">
-            <p class="testimonial-quote">&ldquo;Service Above Self &mdash; Fostering collegiate youth empowerment, sustainable humanitarian service, and enduring fellowship.&rdquo;</p>
-            <div class="testimonial-author">
-              <img loading="lazy" decoding="async" src="assets/footer_badge.png" alt="Rotaract Emblem" style="width: 54px; height: 54px; border-radius: 50%; box-shadow: 0 0 15px rgba(209, 216, 224, 0.4);">
-              <div>
-                <h6 class="author-name">Rotary Club of Cinnamon Gardens</h6>
-                <p class="author-role">Official Sponsor Club &bull; RID 3220</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==========================================================================
-       9. GALLERY - HELLENIC MOSAIC TILE ART
+       9. GALLERY - PHOTO GALLERY
        ========================================================================== -->
   <section id="gallery" class="section-padding">
     <div class="container">
       <div class="section-header" data-aos="fade-up">
-        <span class="section-tag">Visual Chronicles</span>
-        <h2 class="section-title">Hellenic Mosaic Gallery</h2>
+        <span class="section-tag">Our Moments</span>
+        <h2 class="section-title">Photo Gallery</h2>
         <div class="greek-divider">
           <div class="greek-divider-icon">
             <i class="fas fa-camera-retro"></i>
           </div>
         </div>
         <p class="section-subtitle">
-          A vibrant mosaic capturing moments of fellowship, community quests, and celebrations.
+          A look back at our favorite moments of teamwork, service, and fun together.
         </p>
       </div>
 
       <div class="mosaic-grid" data-aos="zoom-in">
-        <!-- Mosaic 1 (Wide) -->
-        <div class="mosaic-item wide">
-          <img loading="lazy" decoding="async" src="assets/gallery/WhatsApp Image 2025-08-16 at 11.22.58_7ce645fb.jpg" alt="Installation Gala">
+        <!-- Mosaic 1 -->
+        <div class="mosaic-item">
+          <img loading="lazy" decoding="async" src="assets/gallery/gallery-searic.jpg" alt="RAC ICBT" style="object-position: center center;">
           <div class="mosaic-overlay">
-            <h5 class="mosaic-title">Grand Installation Ceremony</h5>
-            <span class="mosaic-tag">Club Service &bull; Executive Induction</span>
+            <h5 class="mosaic-title">RAC ICBT</h5>
           </div>
         </div>
 
         <!-- Mosaic 2 -->
         <div class="mosaic-item">
-          <img loading="lazy" decoding="async" src="assets/gallery/IMG-20251019-WA0030.jpg" alt="Community Drive">
+          <img loading="lazy" decoding="async" src="assets/gallery/IMG-20251019-WA0030.jpg" alt="RAC ICBT" style="object-position: center 42%;">
           <div class="mosaic-overlay">
-            <h5 class="mosaic-title">Community Aid Mission</h5>
-            <span class="mosaic-tag">Humanitarian Quest</span>
+            <h5 class="mosaic-title">RAC ICBT</h5>
           </div>
         </div>
 
-        <!-- Mosaic 3 (Tall) -->
-        <div class="mosaic-item tall">
-          <img loading="lazy" decoding="async" src="assets/gallery/IMG-20250924-WA0157.jpg" alt="Youth Leadership Forum">
+        <!-- Mosaic 3 -->
+        <div class="mosaic-item">
+          <img loading="lazy" decoding="async" src="assets/gallery/gallery-beach.jpg" alt="RAC ICBT" style="object-position: center center;">
           <div class="mosaic-overlay">
-            <h5 class="mosaic-title">Youth Leadership Summit</h5>
-            <span class="mosaic-tag">Athena's Wisdom</span>
+            <h5 class="mosaic-title">RAC ICBT</h5>
           </div>
         </div>
 
         <!-- Mosaic 4 -->
         <div class="mosaic-item">
-          <img loading="lazy" decoding="async" src="assets/gallery/IMG-20250716-WA0013.jpg" alt="Rotaract Fellowship">
+          <img loading="lazy" decoding="async" src="assets/gallery/gallery-courtyard.jpg" alt="RAC ICBT" style="object-position: center center;">
           <div class="mosaic-overlay">
-            <h5 class="mosaic-title">Kinship Gathering</h5>
-            <span class="mosaic-tag">Hestia's Hearth</span>
+            <h5 class="mosaic-title">RAC ICBT</h5>
           </div>
         </div>
 
         <!-- Mosaic 5 -->
         <div class="mosaic-item">
-          <img loading="lazy" decoding="async" src="assets/gallery/IMG-20250716-WA0014.jpg" alt="Volunteering Action">
+          <img loading="lazy" decoding="async" src="assets/gallery/gallery-outreach.jpg" alt="RAC ICBT" style="object-position: center center;">
           <div class="mosaic-overlay">
-            <h5 class="mosaic-title">Campus Blood Donation</h5>
-            <span class="mosaic-tag">Healthcare Service</span>
+            <h5 class="mosaic-title">RAC ICBT</h5>
           </div>
         </div>
 
-        <!-- Mosaic 6 (Wide) -->
-        <div class="mosaic-item wide">
-          <img loading="lazy" decoding="async" src="assets/gallery/WhatsApp Image 2025-10-08 at 13.23.24_f326b92c.jpg" alt="Rotaract Teamwork">
+        <!-- Mosaic 6 -->
+        <div class="mosaic-item">
+          <img loading="lazy" decoding="async" src="assets/gallery/WhatsApp Image 2025-10-08 at 13.23.24_f326b92c.jpg" alt="RAC ICBT" style="object-position: center 18%;">
           <div class="mosaic-overlay">
-            <h5 class="mosaic-title">The Spartan Fellowship</h5>
-            <span class="mosaic-tag">District 3220 &bull; RAC ICBT</span>
+            <h5 class="mosaic-title">RAC ICBT</h5>
           </div>
         </div>
       </div>
@@ -946,8 +970,8 @@
   <section id="contact-oracle" class="section-padding bg-light">
     <div class="container">
       <div class="section-header text-center mb-5" data-aos="fade-up">
-        <span class="section-tag">Direct Lines of Missive</span>
-        <h2 class="section-title">The Council Agoras</h2>
+        <span class="section-tag">Get in Touch</span>
+        <h2 class="section-title">Contact Us</h2>
         <div class="greek-divider">
           <div class="greek-divider-icon">
             <i class="fas fa-seedling"></i>
@@ -955,19 +979,19 @@
             <i class="fas fa-seedling"></i>
           </div>
         </div>
-        <p class="section-subtitle">Connect with our executive secretariat, avenue leads, or transmit your inquiry directly to our council.</p>
+        <p class="section-subtitle">Reach out to our club team with questions, ideas, or if you want to join us.</p>
       </div>
 
-      <!-- Contact Info Stelae Grid -->
+      <!-- Contact Info Cards Grid -->
       <div class="row g-4 justify-content-center align-items-stretch mb-5">
-        <!-- Stele 1: Location -->
+        <!-- Card 1: Location -->
         <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
           <div class="contact-stele-card" style="background: #ffffff; border: 1px solid #ded5c5; border-bottom: 4px solid var(--antique-silver, #d1d8e0); border-radius: 12px; padding: 32px 24px; text-align: center; box-shadow: 0 10px 25px rgba(47, 4, 16, 0.08); height: 100%; display: flex; flex-direction: column; align-items: center;">
             <div class="contact-stele-icon" style="width: 65px; height: 65px; border-radius: 50%; background: #000000; color: #ffffff; border: 3px solid var(--antique-silver, #d1d8e0); display: inline-flex; align-items: center; justify-content: center; font-size: 1.5rem; margin-bottom: 18px; box-shadow: 0 0 15px rgba(209, 216, 224, 0.5);">
               <i class="fas fa-map-location-dot"></i>
             </div>
-            <h4 class="greek-heading mb-2" style="font-size: 1.2rem; color: var(--greek-crimson);">Collegiate Sanctuary</h4>
-            <div class="small fw-bold text-uppercase mb-2" style="color: var(--greek-crimson-rich); letter-spacing: 1.2px;">Physical Assembly</div>
+            <h4 class="greek-heading mb-2" style="font-size: 1.2rem; color: var(--greek-crimson);">Our Campus</h4>
+            <div class="small fw-bold text-uppercase mb-2" style="color: var(--greek-crimson-rich); letter-spacing: 1.2px;">Visit Us</div>
             <p class="small text-muted mb-4 flex-grow-1">
               ICBT Colombo Campus<br>
               No. 36, De Kretser Place, Bambalapitiya,<br>
@@ -981,16 +1005,16 @@
           </div>
         </div>
 
-        <!-- Stele 2: Direct Hotline -->
+        <!-- Card 2: Direct Hotline -->
         <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
           <div class="contact-stele-card" style="background: #ffffff; border: 1px solid #ded5c5; border-bottom: 4px solid var(--antique-silver, #d1d8e0); border-radius: 12px; padding: 32px 24px; text-align: center; box-shadow: 0 10px 25px rgba(47, 4, 16, 0.08); height: 100%; display: flex; flex-direction: column; align-items: center;">
             <div class="contact-stele-icon" style="width: 65px; height: 65px; border-radius: 50%; background: #000000; color: #ffffff; border: 3px solid var(--antique-silver, #d1d8e0); display: inline-flex; align-items: center; justify-content: center; font-size: 1.5rem; margin-bottom: 18px; box-shadow: 0 0 15px rgba(209, 216, 224, 0.5);">
               <i class="fab fa-whatsapp"></i>
             </div>
-            <h4 class="greek-heading mb-2" style="font-size: 1.2rem; color: var(--greek-crimson);">Hermes Dispatch</h4>
-            <div class="small fw-bold text-uppercase mb-2" style="color: var(--greek-crimson-rich); letter-spacing: 1.2px;">Hotline &amp; WhatsApp</div>
+            <h4 class="greek-heading mb-2" style="font-size: 1.2rem; color: var(--greek-crimson);">WhatsApp Chat</h4>
+            <div class="small fw-bold text-uppercase mb-2" style="color: var(--greek-crimson-rich); letter-spacing: 1.2px;">Phone &amp; WhatsApp</div>
             <p class="small text-muted mb-2 flex-grow-1">
-              Instant inquiry line for project partnerships, prospective members, and district collaborations.
+              Quick line for project ideas, joining our club, and general questions.
             </p>
             <strong class="d-block mb-3 fs-6" style="color: var(--greek-crimson);">+94 74 086 0054</strong>
             <div class="mt-auto w-100">
@@ -1001,21 +1025,21 @@
           </div>
         </div>
 
-        <!-- Stele 3: Email Scroll -->
+        <!-- Card 3: Email -->
         <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
           <div class="contact-stele-card" style="background: #ffffff; border: 1px solid #ded5c5; border-bottom: 4px solid var(--antique-silver, #d1d8e0); border-radius: 12px; padding: 32px 24px; text-align: center; box-shadow: 0 10px 25px rgba(47, 4, 16, 0.08); height: 100%; display: flex; flex-direction: column; align-items: center;">
             <div class="contact-stele-icon" style="width: 65px; height: 65px; border-radius: 50%; background: #000000; color: #ffffff; border: 3px solid var(--antique-silver, #d1d8e0); display: inline-flex; align-items: center; justify-content: center; font-size: 1.5rem; margin-bottom: 18px; box-shadow: 0 0 15px rgba(209, 216, 224, 0.5);">
               <i class="fas fa-envelope-open-text"></i>
             </div>
-            <h4 class="greek-heading mb-2" style="font-size: 1.2rem; color: var(--greek-crimson);">Sacred Chronicle</h4>
-            <div class="small fw-bold text-uppercase mb-2" style="color: var(--greek-crimson-rich); letter-spacing: 1.2px;">Official Missives</div>
+            <h4 class="greek-heading mb-2" style="font-size: 1.2rem; color: var(--greek-crimson);">Email Us</h4>
+            <div class="small fw-bold text-uppercase mb-2" style="color: var(--greek-crimson-rich); letter-spacing: 1.2px;">Official Email</div>
             <p class="small text-muted mb-2 flex-grow-1">
-              Formal secretarial letters, twin-club proposals, sponsorship invitations, and district missives.
+              For official letters, club partnerships, sponsorships, and questions.
             </p>
             <strong class="d-block mb-3 fs-6" style="color: var(--greek-crimson);">rotaracticbt@gmail.com</strong>
             <div class="mt-auto w-100">
               <a href="mailto:rotaracticbt@gmail.com" class="btn btn-greek btn-silver btn-sm w-100">
-                <i class="fas fa-feather me-1"></i> Draft Email
+                <i class="fas fa-envelope me-1"></i> Send Email
               </a>
             </div>
           </div>
@@ -1024,16 +1048,16 @@
 
       <!-- Interactive Maroon Contact Form & Map Section -->
       <div class="row g-5 align-items-center">
-        <!-- Left Column: The Interactive Sacred Form in Rich Maroon -->
+        <!-- Left Column: Contact Form -->
         <div class="col-lg-6" data-aos="fade-right">
           <div class="p-4 p-md-5 rounded-3 border" style="background: linear-gradient(135deg, #100105 0%, #2f0410 50%, #480a1c 100%); border: 2px solid var(--antique-silver, #d1d8e0) !important; box-shadow: 0 15px 35px rgba(0, 0, 0, 0.55);">
             <div class="d-flex align-items-center gap-3 mb-4">
               <div style="width: 52px; height: 52px; border-radius: 50%; background: #000000; border: 2px solid var(--antique-silver); display: flex; align-items: center; justify-content: center; font-size: 1.3rem; color: #ffffff; box-shadow: 0 0 15px rgba(209, 216, 224, 0.4); flex-shrink: 0;">
-                <i class="fas fa-scroll"></i>
+                <i class="fas fa-envelope"></i>
               </div>
               <div>
-                <h3 class="greek-title mb-0 text-white" style="font-size: 1.5rem;">Inscribe A Missive</h3>
-                <small class="text-light opacity-75">Transmit your message or inquiry directly to our team</small>
+                <h3 class="greek-title mb-0 text-white" style="font-size: 1.5rem;">Send a Message</h3>
+                <small class="text-light opacity-75">Write to our team and we will reply soon</small>
               </div>
             </div>
 
@@ -1041,11 +1065,11 @@
               <input type="hidden" name="_captcha" value="false">
               <input type="hidden" name="_template" value="table">
               <input type="hidden" name="_next" value="https://racicbt.org/index.html?status=success">
-              <input type="hidden" name="_subject" value="New Inquiry via racicbt.org (Homepage)">
+              <input type="hidden" name="_subject" value="New Message via racicbt.org (Homepage)">
               <div class="row g-3 mb-3">
                 <div class="col-md-6">
-                  <label class="form-label fw-bold small text-uppercase text-light"><i class="fas fa-user me-1 text-white"></i> Noble Name</label>
-                  <input type="text" id="indexContactName" name="name" class="greek-form-control" placeholder="e.g. Masato Methun" required>
+                  <label class="form-label fw-bold small text-uppercase text-light"><i class="fas fa-user me-1 text-white"></i> Your Name</label>
+                  <input type="text" id="indexContactName" name="name" class="greek-form-control" placeholder="e.g. Kasun Perera" required>
                 </div>
                 <div class="col-md-6">
                   <label class="form-label fw-bold small text-uppercase text-light"><i class="fas fa-phone me-1 text-white"></i> Phone / WhatsApp</label>
@@ -1054,26 +1078,26 @@
               </div>
 
               <div class="mb-3">
-                <label class="form-label fw-bold small text-uppercase text-light"><i class="fas fa-envelope me-1 text-white"></i> Electronic Mail</label>
-                <input type="email" id="indexContactEmail" name="email" class="greek-form-control" placeholder="noble.leader@domain.com" required>
+                <label class="form-label fw-bold small text-uppercase text-light"><i class="fas fa-envelope me-1 text-white"></i> Email Address</label>
+                <input type="email" id="indexContactEmail" name="email" class="greek-form-control" placeholder="yourname@example.com" required>
               </div>
 
               <div class="mb-4">
-                <label class="form-label fw-bold small text-uppercase text-light"><i class="fas fa-feather me-1 text-white"></i> Message Inscription</label>
-                <textarea id="indexContactMessage" name="message" rows="4" class="greek-form-control" placeholder="Write your words of fellowship, proposal, or question..." required></textarea>
+                <label class="form-label fw-bold small text-uppercase text-light"><i class="fas fa-comment-dots me-1 text-white"></i> Your Message</label>
+                <textarea id="indexContactMessage" name="message" rows="4" class="greek-form-control" placeholder="Write your question, idea, or message here..." required></textarea>
               </div>
 
               <button type="submit" id="btnSubmitIndexForm" class="btn btn-greek btn-silver w-100 py-3 fs-6 mb-3">
-                <i class="fas fa-paper-plane me-2"></i> Transmit Sacred Missive
+                <i class="fas fa-paper-plane me-2"></i> Send Message
               </button>
 
               <!-- Direct Instant Dispatch Shortcuts -->
               <div class="d-flex flex-column flex-sm-row gap-2 pt-2 border-top border-secondary border-opacity-50">
                 <button type="button" id="btnIndexSendWhatsApp" class="btn btn-greek btn-stone btn-sm flex-fill py-2">
-                  <i class="fab fa-whatsapp me-1 text-success"></i> Direct WhatsApp
+                  <i class="fab fa-whatsapp me-1 text-success"></i> WhatsApp Us
                 </button>
                 <button type="button" id="btnIndexSendEmail" class="btn btn-greek btn-stone btn-sm flex-fill py-2">
-                  <i class="fas fa-envelope me-1 text-warning"></i> Open Mail Client
+                  <i class="fas fa-envelope me-1 text-warning"></i> Send via Email
                 </button>
               </div>
 
@@ -1094,17 +1118,6 @@
               loading="lazy"
               referrerpolicy="no-referrer-when-downgrade">
             </iframe>
-          </div>
-        </div>
-
-            <div class="d-flex flex-column flex-sm-row gap-2">
-              <a href="https://maps.google.com/?q=ICBT+Campus+Colombo" target="_blank" class="btn btn-greek btn-stone flex-fill py-2 text-center">
-                <i class="fas fa-diamond-turn-right me-1 text-danger"></i> Campus Directions
-              </a>
-              <a href="https://wa.me/94740860054" target="_blank" class="btn btn-greek btn-silver flex-fill py-2 text-center">
-                <i class="fab fa-whatsapp me-1 text-success"></i> Confirm Attendance
-              </a>
-            </div>
           </div>
         </div>
       </div>
@@ -1128,16 +1141,16 @@
               <small class="text-light opacity-75">District 3220 &bull; Chartered 2018</small>
             </div>
           </div>
-          <p class="small text-light opacity-75 mb-2">Proudly sponsored by the <strong>Rotary Club of Cinnamon Gardens</strong> (RID 3220). Dedicated to transforming collegiate ambitions into sustainable community actions through leadership and service.</p>
+          <p class="small text-light opacity-75 mb-2">Proudly sponsored by the <strong>Rotary Club of Cinnamon Gardens</strong> (RID 3220). Helping students grow through friendship, leadership, and community service.</p>
           <div class="d-flex align-items-center gap-2 mt-3">
             <span class="badge bg-dark border border-secondary text-white p-2">Sri Lanka <img loading="lazy" decoding="async" src="https://flagcdn.com/w20/lk.png" alt="LK" width="16"></span>
             <span class="badge bg-dark border border-secondary text-white p-2">Maldives <img loading="lazy" decoding="async" src="https://flagcdn.com/w20/mv.png" alt="MV" width="16"></span>
           </div>
         </div>
 
-        <!-- Col 2: The Temple Portals (Quick Links) -->
+        <!-- Col 2: Quick Links -->
         <div class="col-sm-6 col-lg-2 footer-column-pillar">
-          <h5 class="footer-heading">Portals</h5>
+          <h5 class="footer-heading">Quick Links</h5>
           <ul class="footer-links-list">
             <li><a href="index.html">Home</a></li>
             <li><a href="about.html">About Us</a></li>
@@ -1148,7 +1161,7 @@
           </ul>
         </div>
 
-        <!-- Col 3: Archives & Team -->
+        <!-- Col 3: Avenues -->
                 <div class="col-sm-6 col-lg-3 footer-column-pillar">
           <h5 class="footer-heading">Avenues</h5>
           <ul class="footer-links-list">
@@ -1157,14 +1170,14 @@
             <li><a href="profetionald.html">Professional Development</a></li>
             <li><a href="sportsrecreation.html">Sports &amp; Recreation</a></li>
             <li><a href="internationalser.html">International Service</a></li>
-            <li><a href="pr.html">Digital Services</a></li>
+            <li><a href="pr.html">Public Relations</a></li>
           </ul>
         </div>
 
-        <!-- Col 4: Coin Social Icons & Inquiries -->
+        <!-- Col 4: Social Links -->
         <div class="col-lg-3 footer-column-pillar">
-          <h5 class="footer-heading">Council Heralds</h5>
-          <p class="small text-light opacity-75 mb-3">Connect across our digital agoras:</p>
+          <h5 class="footer-heading">Follow Us</h5>
+          <p class="small text-light opacity-75 mb-3">Stay connected with us online:</p>
           <div class="d-flex flex-wrap">
             <a href="https://www.facebook.com/rotaracticbt" target="_blank" class="coin-social-btn" title="Facebook"><i class="fab fa-facebook-f"></i></a>
             <a href="https://www.instagram.com/rotaracticbt/" target="_blank" class="coin-social-btn" title="Instagram"><i class="fab fa-instagram"></i></a>

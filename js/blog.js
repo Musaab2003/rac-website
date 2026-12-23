@@ -61,7 +61,7 @@ async function loadBlogs() {
       <div class="spinner-border text-crimson" role="status" style="color: var(--greek-crimson, #2f0410);">
         <span class="visually-hidden">Loading...</span>
       </div>
-      <p class="mt-3 text-muted" style="font-family: 'Cinzel', serif;">Retrieving Hellenic Chronicles...</p>
+      <p class="mt-3 text-muted" style="font-family: 'Cinzel', serif;">Loading Blog Stories...</p>
     </div>
   `;
 
@@ -140,8 +140,8 @@ async function loadBlogs() {
         dateFormatted: "August 12, 2025",
         author: "Editorial Board",
         image: "assets/gallery/IMG-20250813-WA0003.jpg",
-        excerpt: "Mobilizing collegiate youth through interactive workshops, leadership forums, and high-impact social initiatives across our community.",
-        content: "International Youth Day brought together passionate young leaders from across the region to deliberate on modern challenges and opportunities.",
+        excerpt: "Bringing young people together through fun workshops, leadership talks, and helpful community activities.",
+        content: "International Youth Day brought young leaders together to share ideas and talk about how we can help our communities.",
         link: "blogPost1.html"
       }
     ];
@@ -201,7 +201,7 @@ function renderBlogGrid() {
             </p>
             <div class="blog-read-action">
               <a href="${blog.link || '#'}" ${!blog.link ? `onclick="openBlogReader('${blog.id}'); return false;"` : ''} class="btn btn-greek btn-crimson btn-sm w-100">
-                <i class="fas fa-feather-alt me-1"></i> Read Chronicle
+                <i class="fas fa-book-open me-1"></i> Read Story
               </a>
             </div>
           </div>

@@ -79,41 +79,41 @@
   },
   {
     "id": "blog-2",
-    "title": "International Friendship Day Conclave",
+    "title": "International Friendship Day Gathering",
     "category": "club-service",
     "categoryLabel": "Club Service",
     "date": "2025-07-30",
     "dateFormatted": "July 30, 2025",
     "author": "Club Service Avenue",
     "image": "assets/gallery/IMG-20250730-WA0006.jpg",
-    "excerpt": "Discover the bonds of eternal camaraderie that unite Rotaract members across campuses, forging lifelong partnerships and leadership synergy.",
-    "content": "Friendship and fellowship are the cornerstone of Rotaract. In this special conclave, members engaged in team-building activities, cultural exchanges, and storytelling sessions celebrating the unity and diverse strengths that make our club an inspiring family.",
+    "excerpt": "Celebrating the strong friendships that connect Rotaract members across campuses and build great teamwork.",
+    "content": "Friendship and caring are at the heart of Rotaract. In this special gathering, members joined fun team games, shared stories, and celebrated the friendships that make our club feel like one big family.",
     "link": "blogPost2.html"
   },
   {
     "id": "blog-3",
-    "title": "Sacred Donations & Relief Mission",
+    "title": "Donations & Community Help",
     "category": "community-service",
     "categoryLabel": "Community Service",
     "date": "2025-10-19",
     "dateFormatted": "October 19, 2025",
     "author": "Community Service Avenue",
     "image": "assets/gallery/IMG-20251019-WA0035.jpg",
-    "excerpt": "Delivering essential educational supplies, nutrition packages, and humanitarian care to underserved schools and vulnerable families.",
-    "content": "With the generous support of our partners and members, the Community Service avenue conducted an extensive relief drive, providing educational materials, stationery packs, and essential dry rations to families and schoolchildren in rural regions.",
+    "excerpt": "Giving school books, food packs, and daily help to village schools and families who need support.",
+    "content": "With kind support from our partners and members, our Community Service team ran a donation drive to share school supplies, stationery packs, and dry food items with families and students in village areas.",
     "link": "blogPost3.html"
   },
   {
     "id": "blog-4",
-    "title": "Pawsitive Impact: Humane Welfare",
+    "title": "Pawsitive Impact: Caring for Street Animals",
     "category": "community-service",
     "categoryLabel": "Community Service",
     "date": "2025-11-05",
     "dateFormatted": "November 5, 2025",
     "author": "Community Service Avenue",
     "image": "assets/community/commi6.jfif",
-    "excerpt": "Strengthening community responsibility through animal shelter support, rabies vaccinations, feeding drives, and compassionate care.",
-    "content": "Our furry friends deserve love and protection. The Pawsitive Impact initiative conducted welfare visits to local shelters, facilitated medical aid and vaccinations for strays, and distributed pet nutrition packs, spreading compassion throughout our locale.",
+    "excerpt": "Helping animal shelters, supporting vaccines, feeding street animals, and caring for them kindly.",
+    "content": "Street animals deserve care and kindness. During Pawsitive Impact, our team visited local shelters, helped with vaccines and medical care for stray animals, and shared pet food packs around the area.",
     "link": "blogPost4.html"
   },
   {
@@ -125,8 +125,8 @@
     "dateFormatted": "August 12, 2025",
     "author": "Editorial Board",
     "image": "assets/gallery/IMG-20250813-WA0003.jpg",
-    "excerpt": "Mobilizing collegiate youth through interactive workshops, leadership forums, and high-impact social initiatives across our community.",
-    "content": "International Youth Day brought together passionate young leaders from across the region to deliberate on modern challenges and opportunities. The day featured keynote addresses, interactive workshops, and collaborative action plans designed to empower participants to drive sustainable positive change in their campuses and communities.",
+    "excerpt": "Bringing young people together for helpful workshops, leadership talks, and fun community activities.",
+    "content": "International Youth Day brought friendly young leaders together to talk about real-life challenges and share ideas. The day included speaker talks, interactive workshops, and group plans to help students make a positive difference on campus and in the community.",
     "link": "blogPost1.html"
   }
 ]
